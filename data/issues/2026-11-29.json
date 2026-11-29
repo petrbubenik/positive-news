@@ -1,0 +1,141 @@
+{
+  "date": "2026-11-29",
+  "note": "",
+  "stories": [
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Pět stoletých baobabů zachránili úřady a přesadili je zpět do přírody",
+      "summary_cs": "Pět baobabů starých zhruba 200 až 300 let zachránili jihoafričtí úřady poté, co je kdosi bez povolení vykopal a připravoval k vývozu soukromému sběrateli v Gruzii. Stromy objevili v červenci na parkovišti v přístavním městě Durban a v listopadu je přesadili do soukromé rezervace Timbavati u národního parku Kruger. Přepravu zajistila pětice nákladních vozidel a jeřáby. Stromy navzdory měsícům na asfaltu znovu pučí. Elektrický plot je ochrání před slony a jejich růst budou deset let kontrolovat dvakrát ročně.",
+      "region_cs": "Jižní Afrika",
+      "sources": [
+        {
+          "outlet": "ABC News (US)",
+          "url": "https://abcnews.com/International/wireStory/south-africa-makes-ditch-effort-save-centuries-baobab-138510163"
+        },
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/south-africa-makes-a-last-ditch-effort-to-save-centuries-old-baobab-trees-dug-up-for-export"
+        }
+      ],
+      "original_titles": [
+        "South Africa makes a last-ditch effort to save centuries-old baobab trees dug up for export",
+        "South Africa makes a last-ditch effort to save centuries-old baobab trees dug up for export"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Nový lék v myších pokusech rozbíjí obranu nádorů a probouzí imunitu",
+      "summary_cs": "Experimentální lék rozbíjí ochranný štít, který nádory kolem sebe vytvářejí, a pomáhá imunitnímu systému je napadnout. Látka FEBP-sTβRII se cíleně hromadí v nádorech a blokuje molekulu TGF-β. U myší zlikvidovala agresivní nádory slinivky břišní, zabránila šíření rakoviny prsu a vytvořila dlouhodobou imunitní paměť, která chránila i proti jiným typům nádorů. Studii vedl tým kolem Seong-Jin Kima z firmy MedPacto v Soulu a vyšla v časopise Cancer Cell. Zatím jde o výsledky na zvířatech a k lidem je ještě daleko.",
+      "region_cs": "Jižní Korea, USA",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm"
+        },
+        {
+          "outlet": "Studie: Cancer Cell",
+          "url": "https://doi.org/10.1016/j.ccell.2026.10.007"
+        }
+      ],
+      "original_titles": [
+        "New cancer drug tears down tumors’ walls and unleashes the immune system",
+        "A stroma-sensing TGF-β blockade reprograms CAF-myeloid niches to induce durable tumor immunity"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Uganda zahájila první mRNA studii vakcíny proti ebole v Africe",
+      "summary_cs": "Uganda spustila první mRNA klinickou studii proti ebole na africkém kontinentu. Experimentální vakcínu vyvinutou společností Moderna testuje 224 dobrovolníků ve věku od jednoho do 65 let, cílem je ověřit bezpečnost a schopnost vyvolat imunitní odpověď. Vakcína míří na kmen bundibugyo, který od května způsobil v Demokratické republice Kongo více než 5 700 úmrtí. Organizace Gavi zajistila 1,5 milionu dávek jiné experimentální vakcíny z Oxfordské univerzity a výsledky studií očekává nejpozději v první polovině roku 2027.",
+      "region_cs": "Uganda, Demokratická republika Kongo",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial"
+        },
+        {
+          "outlet": "Phys.org",
+          "url": "https://medicalxpress.com/news/2026-11-mrna-ebola-vaccine-trial-uganda.html"
+        }
+      ],
+      "original_titles": [
+        "Uganda begins Africa's first mRNA Ebola vaccine trial",
+        "mRNA Ebola vaccine trial starts in Uganda: Institute"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Sources are teasers only, and the coverage centres on challenges and lost trade preferences, so the positive news is not clearly dominant.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Laos faces calls to spur reforms after exit from least developed country list",
+        "Laos ends 55 years on UN list of least developed countries"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "The BBC report is dated December 2025, so the award announcement is largely old news resurfacing; the coverage is also centred on a deadly terror attack.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Bondi Beach attack hero receives Australia’s highest bravery award",
+        "Bondi Beach shooting hero awarded top bravery honour in Australia",
+        "Bondi beach attack hero receives Australia's civilian bravery award"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only one source (Mongabay) supports the specific reforestation story; the UNHCR page is a generic portal that does not back the claims.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Refugee families use agroforestry to restore degraded landscape in Bangladesh camp",
+        "Operational Overview"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 3,
+      "published": false,
+      "rejection_reason": "Mainly a procedural rule change; the good news is a minor convenience detail and the changes still need parliamentary approval.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Pharmacies get new powers to swap prescriptions during shortages",
+        "Pharmacies given new powers to substitute prescriptions amid shortages"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 70405,
+    "output_tokens": 10290,
+    "cost_usd": 0.012185499999999998
+  },
+  "buttondown_id": "em_2b6b7cd2rm803rbm2ymse7db3w",
+  "sent_live": true
+}
