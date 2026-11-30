@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-30",
+  "note": "",
+  "stories": [
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Krevní test pomůže najít původ „záhadných“ nádorů v Anglii",
+      "summary_cs": "NHS jako první země na světě začne rutinně nabízet genomické vyšetření krve pacientům s rakovinou neznámého primárního ogniska. Týkat se bude zhruba 4 000 lidí ročně. Test analyzuje drobné úlomky nádorové DNA v krvi a pomáhá určit, kde choroba začala, takže lékaři mohou rychleji nasadit cílenou léčbu nebo nabídnout účast v klinických studiích. Odběr lze provést v místní nemocnici a vzorek se pošle do specializované laboratoře. Jeden z pacientů, Chris Russell z Derbyshire, díky testu dostal správnou léčbu a jeho poslední vyšetření neukazuje známky nemoci. Odborníci upozorňují, že je třeba dalšího výzkumu.",
+      "region_cs": "Anglie, Spojené království",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers"
+        }
+      ],
+      "original_titles": [
+        "Patients in England could get blood test to identify their ‘mystery’ cancers",
+        "Cancer-finding blood tests for patients with baffling disease"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Populace vzácných ryb z Devils Hole se více než zdvojnásobila",
+      "summary_cs": "Populace kriticky ohroženého pupfish z Devils Hole v Nevadě se od loňska více než zdvojnásobila. Národní park Death Valley při říjnovém sčítání napočítal 137 ryb, oproti 69 na podzim 2025. Oživení přišlo po vypuštění 72 ryb chovaných v zajetí mezi březnem 2025 a únorem 2026, které pomohly poté, co dvě zemětřesení v roce 2025 narušila jejich biotop. Biologové věří, že většina ryb se vylíhla přímo v jezírku. Populace je stále výrazně pod úrovní z předchozích desetiletí, takže výsledek je povzbudivý, ale křehký.",
+      "region_cs": "USA, Nevada",
+      "sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/11/devils-hole-pupfish-population-doubles-but-remains-historically-low/"
+        },
+        {
+          "outlet": "nps.gov",
+          "url": "https://www.nps.gov/deva/learn/news/rare-devils-hole-pupfish-count-more-than-doubles-since-fall-2025.htm"
+        }
+      ],
+      "original_titles": [
+        "Devils Hole pupfish population doubles, but remains historically low",
+        "News Release"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Tygři se po letech vrátili do thajské chráněné oblasti a rozmnožují se",
+      "summary_cs": "V thajské chráněné oblasti Salak Phra se po desetiletích opět usadili a rozmnožují tygři. Kamerové pasti z roku 2025 zachytily pět tygrů, včetně dvou mláďat, a tři dospělí jedinci se sem přestěhovali ze sousedních území. Klíčové bylo obnovení kořisti: od roku 2011 sem vláda a později soukromý chov vypustily jelena, prasete, sambara a banteng. Populace tygrů v celém Západním lesním komplexu vzrostla z asi 40 v roce 2007 na více než 140 v roce 2024. Studie vyšla v časopise Restoration Ecology.",
+      "region_cs": "Thajsko",
+      "sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/"
+        },
+        {
+          "outlet": "Studie: Restoration Ecology",
+          "url": "https://doi.org/10.1111/rec.70544"
+        }
+      ],
+      "original_titles": [
+        "Tigers reclaim lost territory in Thailand as conservation efforts start to pay off",
+        "Prey restoration facilitates early tiger recolonization in a human‐dominated protected area of Thailand"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": false,
+      "rejection_reason": "Old news resurfacing: the underlying baxdrostat study was published in the Journal of the American Society of Nephrology in September 2025, and the only other source is an aggregator repost.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "New pill lowers stubborn high blood pressure and may protect the kidneys",
+        "Efficacy and Safety of Baxdrostat in Participants with CKD and Uncontrolled Hypertension"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Not genuinely positive: the approval of a limited pilot force is overshadowed by ongoing strikes, more than 1,600 deaths since the ceasefire, stalled reconstruction and an unclear mandate.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Israel approves limited deployment of international force in Gaza",
+        "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
+        "Israel clears \"initial pilot\" peacekeeping force to enter Gaza",
+        "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
+        "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Not genuinely positive: the study mainly documents a collapse of seagrass and a dugong population falling from about 194 to about 50; the hopeful element is only a minor detail.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "From sky to seabed: Thai scientists harness drones and satellites to help save dugong population",
+        "Habitat Decline and Dugong Distribution Shifts in Relation to Seagrass Meadows at Libong Island, Trang, Thailand"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 3,
+      "published": false,
+      "rejection_reason": "Not clearly positive: the story is mainly about a deadly Ebola outbreak that killed the newborn's mother, and both sources are teasers only.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Newborn baby who lost mum to Ebola survives disease",
+        "As Congo’s Ebola outbreak proves especially deadly for children, a newborn baby survives"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 81390,
+    "output_tokens": 9290,
+    "cost_usd": 0.012783999999999998
+  },
+  "buttondown_id": "em_2c38wwgtq180k9dxb5d2x10jk5",
+  "sent_live": true
+}
