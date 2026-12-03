@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-03",
+  "note": "",
+  "stories": [
+    {
+      "topic": "tech",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Zákaz AI nástrojů pro sexualizované deepfaky platí v EU od začátku prosince",
+      "summary_cs": "Od 2. prosince platí v Evropské unii zákaz systémů s umělou inteligencí, které vytvářejí sexuálně explicitní snímky reálných lidí bez jejich souhlasu. Zákaz se týká takzvaných „nudifier“ aplikací a vznikl po celosvětovém pobouření nad nahými snímky generovanými chatbotem Grok. Evropská komise zároveň požádala Apple, Google a Meta o informace, jak brání šíření takových aplikací ve svých obchodech a vyhledávačích. Komise zdůrazňuje, že žádost o informace sama o sobě neznamená porušení zákona, ale může vést k šetřením a pokutám. Eurokomisařka Henna Virkkunenová označila nelegální deepfaky za formu násilí na základě pohlaví.",
+      "region_cs": "Evropská unie",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect"
+        },
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/technology/eu-ban-on-sexualised-ai-deepfakes-kicks-in/article71771770.ece"
+        }
+      ],
+      "original_titles": [
+        "EU ban on sexualised AI deepfakes kicks in",
+        "A first step or a cure-all? How effective will the EU's 'nudification' ban actually be?",
+        "EU ban on sexualised AI deepfake apps takes effect"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Wegovy by mohl být v Anglii hrazen z NHS pro těžké onemocnění jater",
+      "summary_cs": "Britská zdravotní služba NHS by od roku 2027 mohla nabízet přípravek Wegovy pacientům v Anglii s těžkou formou tučnoty jater, takzvanou MASH. Úřady uvedly, že by léčba mohla pomoci více než 60 000 pacientům ročně. Wegovy je lék ze skupiny GLP-1, který je pro toto onemocnění schválen a dosud je známý hlavně jako prostředek proti obezitě. Nemoc může vést k zánětu a poškození jater, a včasná léčba je proto pro pacienty zásadní.",
+      "region_cs": "Velká Británie, Anglie",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/03/nhs-wegovy-england-fatty-liver-disease-mash"
+        },
+        {
+          "outlet": "New Scientist",
+          "url": "https://www.newscientist.com/article/2602080-wegovy-will-be-available-on-the-nhs-for-severe-liver-disease-next-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        }
+      ],
+      "original_titles": [
+        "NHS could offer Wegovy to patients in England with serious fatty liver disease",
+        "Wegovy will be available on the NHS for severe liver disease next year"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Pacienti v Anglii dostanou AI test, který předpoví infarkt s předstihem deseti let",
+      "summary_cs": "Britský institut NICE doporučil používat umělou inteligenci CaRi-Heart u všech pacientů, kteří podstoupí srdeční CT vyšetření kvůli bolesti na hrudi. Nástroj odhaluje skryté známky zánětu v srdečních tepnách a dokáže předpovědět riziko infarktu až deset let předem. Média jej označují za světový primát a podle britské Nadace pro srdeční choroby by mohl každoročně zachránit tisíce životů. Nabídka se zatím týká pacientů v Anglii.",
+      "region_cs": "Velká Británie, Anglie",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/c9y7rv2r37gyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_titles": [
+        "AI heart attack predictor approved for NHS use",
+        "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Největší přechod pro divokou zvěř na světě se otevřel u Los Angeles",
+      "summary_cs": "Nedaleko Los Angeles se otevřel Wallis Annenberg Wildlife Crossing, největší přechod pro divokou zvěř na světě. Přes více než 380 metrů dlouhý most vedoucí přes deset jízdních pruhů dálnice US 101 projede denně přibližně 300 000 vozidel. Stavba za 114 milionů dolarů má pomoci horským lvům, rysům, medvědům a dalším živočichům zmírnit izolaci a příbuzenské křížení. Zvířata přechod podle organizátorů již využívají a kamery zachytily kojoty. Projekt může sloužit jako vzor i pro další podobné stavby.",
+      "region_cs": "USA, Kalifornie",
+      "sources": [
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/united-states/enormous-wildlife-crossing-opens-in-los-angeles"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html"
+        },
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california"
+        },
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/wildlife-crossing-los-angeles-mountain-lions-wallis-annenberg-b3095424.html"
+        }
+      ],
+      "original_titles": [
+        "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
+        "Enormous wildlife crossing opens in Los Angeles",
+        "The World’s Largest Wildlife Crossing Opens Near Los Angeles",
+        "World's largest wildlife crossing opens in California",
+        "World’s largest wildlife crossing opens today - here is its purpose"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Elektromobily v EU poprvé za celý rok předstihly nová auta na benzin",
+      "summary_cs": "Elektromobily v EU poprvé za celých dvanáct měsíců předstihly nově registrovaná auta na benzin. Podle think tanku Ember tvořily v období do října 2026 podíl 23 procent všech nových registrací, zatímco benzinové vozy klesly na 22 procent. Analytici to označují za milník v přechodu k čistší dopravě. Rekordní podíly elektromobilů na trhu zaznamenalo 49 zemí. Ember je energetický think tank, který sleduje vývoj výroby elektřiny a dopravy.",
+      "region_cs": "Evropská unie",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time"
+        },
+        {
+          "outlet": "The Verge",
+          "url": "https://www.theverge.com/transportation/1048547/evs-just-outsold-gas-cars-in-europe-over-a-full-year"
+        }
+      ],
+      "original_titles": [
+        "EVs outsell petrol cars in EU over a full year for the first time",
+        "EVs just outsold gas cars in Europe over a full year."
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Haiti otevřela novou veřejnou nemocnici dva roky po útocích gangů",
+      "summary_cs": "V Port-au-Prince byla ve středu otevřena nová veřejná nemocnice, která nahrazuje dlouho uzavřenou největší státní nemocnici. Při slavnostním zahájení nepadla jediná rána a první pacienti, více než sto lidí, dostali lékařskou péči. Zařízení vzniklo v areálu bývalé vojenské nemocnice přes ulici od původní budovy. Situace ve městě zůstává nestabilní, gangy podle odhadů kontrolují zhruba 70 procent hlavního města. Světová zdravotnická organizace upozorňuje, že polovina zdravotnických zařízení v Port-au-Prince nefunguje.",
+      "region_cs": "Haiti",
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/haiti/haiti-opens-new-public-hospital-major-triumph-violent-gangs-rcna612479"
+        },
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/haiti-reopens-main-hospital-after-earlier-attempts-ended-in-gunfire"
+        },
+        {
+          "outlet": "ABC News (US)",
+          "url": "https://abcnews.com/International/wireStory/haiti-opens-new-public-hospital-major-triumph-violent-138611776"
+        }
+      ],
+      "original_titles": [
+        "Haiti reopens main hospital after earlier attempts ended in gunfire",
+        "Haiti opens new public hospital in major triumph over violent gangs",
+        "Haiti opens new public hospital in major triumph over violent gangs"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Nová data z teleskopu Gaia odhalila tisíce možných planet a černé díry",
+      "summary_cs": "Evropská vesmírná agentura ESA zveřejnila čtvrtou a dosud nejrozsáhlejší sadu dat z observatoře Gaia, která mapuje Mléčnou dráhu. Obsahuje pozorování 2,8 miliardy hvězd a dalších objektů, tedy přibližně o miliardu více než předchozí verze. Astronomové v nich již našli 23 nových uspaných černých děr, z nichž nejhmotnější má 37 hmotností Slunce. Data naznačují i tisíce možných exoplanet. Gaia byla vyřazena z provozu v roce 2025 a vědci na jejích datech budou pracovat ještě léta.",
+      "region_cs": "Vesmír, Mléčná dráha",
+      "sources": [
+        {
+          "outlet": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/gaias-latest-greatest-data-release-is-a-gold-mine-of-galactic-discovery/"
+        },
+        {
+          "outlet": "Sky News",
+          "url": "https://news.sky.com/story/billions-of-stars-new-planets-and-hidden-black-holes-revealed-in-new-map-of-milky-way-13619113"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
+        },
+        {
+          "outlet": "Science (AAAS)",
+          "url": "https://www.science.org/content/article/european-satellite-reveals-trove-giant-planets"
+        },
+        {
+          "outlet": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03929-9"
+        }
+      ],
+      "original_titles": [
+        "Billions of stars, new planets and hidden black holes revealed in new map of Milky Way",
+        "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+        "European satellite reveals a trove of giant planets",
+        "Gaia’s latest, greatest data release is a gold mine of galactic discovery",
+        "Most detailed Milky Way map yet reveals hidden black holes and host of new planets"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 99621,
+    "output_tokens": 13308,
+    "cost_usd": 0.016616099999999998
+  },
+  "buttondown_id": "em_2wgcqwnptj8tar2we1pvcmwvwm",
+  "sent_live": true
+}
