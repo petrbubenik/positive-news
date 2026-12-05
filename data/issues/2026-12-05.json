@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-05",
+  "note": "",
+  "stories": [
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Obří hmyz wētāpunga se po patnácti letech ochrany vrací do přírody",
+      "summary_cs": "Novozélandský wētāpunga, jeden z nejtěžších hmyzích druhů na světě, se vrací z pokraje vyhynutí. Chovatelé z Butterfly Creek a aucklandské zoo za patnáct let vychovali desítky tisíc jedinců, a ochránci jich vypustili do volné přírody více než 11 000 v 45 přesunech. Vznikly tak nové populace na deseti lokalitách, včetně ostrovů bez introdukovaných predátorů v zálivu Hauraki a v oblasti Bay of Islands. Stav druhu se podle výzkumníků výrazně zlepšil. Autoři studie v časopise New Zealand Journal of Zoology doufají, že podobný postup pomůže i dalším ohroženým bezobratlým.",
+      "region_cs": "Nový Zéland",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+        },
+        {
+          "outlet": "Studie: New Zealand Journal of Zoology",
+          "url": "https://doi.org/10.1002/njz2.70061"
+        }
+      ],
+      "original_titles": [
+        "One of the world’s largest insects is making an incredible comeback",
+        "Captive Breeding Programme Enables a Successful Wētāpunga ( Deinacrida heteracantha : Orthoptera: Anostostomatidae) Recovery Programme"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Ostatky šesti domorodců z pařížské „lidské zoo“ se vrátily domů",
+      "summary_cs": "Po 134 letech se ostatky šesti domorodých obyvatel z kmenů Kali’na a Arawak vrátily do Francouzské Guyany a Surinamu. Tito lidé zemřeli v roce 1892 v Paříži, kde byli vystavováni v zábavním parku Jardin d’Acclimatation. Delegace z Francouzské Guyany si je převzala při obřadu v Muzeu člověka, kde zazněl šamanský zpěv a modlitby. Emmanuel Macron navrácení označil za „akt pravdy“, a to díky zvláštnímu zákonu schválenému v červnu. Iniciátorka kampaně Corinne Toka-Devilliersová řekla, že jejich duše se „odlehčily“. Podobné žádosti nyní podávají i zástupci dalších území.",
+      "region_cs": "Francie, Francouzská Guyana, Surinam",
+      "sources": [
+        {
+          "outlet": "ABC News (US)",
+          "url": "https://abcnews.com/International/wireStory/after-134-years-6-indigenous-people-south-america-138651664"
+        },
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/human-zoo-paris-bodies-returned-b3096825.html"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris"
+        }
+      ],
+      "original_titles": [
+        "‘Their souls have been lightened’: Bodies of Indigenous people displayed in Paris ‘human zoo’ return home",
+        "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+        "After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Muž z Da Nangu vytáhl z kolejí kamaráda těsně před projíždějícím vlakem",
+      "summary_cs": "Ve vietnamském Da Nangu zachránil šestapadesátiletý Than Nhon bezvědomého motorkáře, který se pokusil přejet přejezd, když už se zavíraly závory. Motorkář narazil do závory, vypadl ze sedla a skončil na kolejích. Than Nhon nechal svůj motocykl a odtáhl ho z dráhy jen několik sekund před průjezdem osobního vlaku. Teprve potom zjistil, že zachráněný muž je jeho přítel Nguyen Dinh Dinh. Zraněný skončil v nemocnici se zlomeninami žeber. Železniční úřady záchranu oceňují. Záznam z kamer zachytil celý zásah.",
+      "region_cs": "Vietnam, Da Nang",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/04/footage-shows-man-pulling-unconscious-biker-off-tracks-seconds-before-train"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html"
+        }
+      ],
+      "original_titles": [
+        "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+        "Footage shows man pulling unconscious biker off tracks seconds before train"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Japonský soud uznal sňatek dvou žen uzavřený ve Francii",
+      "summary_cs": "Pobočka rodinného soudu v Kóbe rozhodla, že sňatek japonské ženy a jejího francouzského partnerství uzavřený v roce 2018 ve Francii je v Japonsku platný. Soud nařídil městu Amagasaki, aby manželský list přijalo a do rodinného zápisu japonské ženy doplnilo údaje o manželce. Podle advokátů jde o první japonské soudní rozhodnutí, které podle rodinného zákona uznává zahraniční sňatek osob stejného pohlaví. Soudce uvedl, že platnost manželství lze posuzovat nezávisle na omezeních v japonských zákonech. Rozhodnutí přichází v době, kdy nejvyšší soud v Japonsku připravuje zásadní verdikt.",
+      "region_cs": "Japonsko, Kóbe",
+      "sources": [
+        {
+          "outlet": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/same-sex-marriage-abroad/"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.msn.com/en-us/news/other/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say/ar-AA2iPiSr"
+        }
+      ],
+      "original_titles": [
+        "Kobe court finds same-sex marriage from abroad valid",
+        "Japan court recognises overseas same-sex marriage in first-of-its-kind ruling, lawyers say"
+      ]
+    },
+    {
+      "topic": "tech",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Both sources are the same AP wire report, so there is no independent second source; the framing is also mixed with the collapse of the UN climate talks.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Renewable energy is still growing globally, despite collapse of UN climate talks",
+        "Renewable energy is still growing globally, despite failed COP31 climate talks"
+      ]
+    },
+    {
+      "topic": "tech",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only DW reports the Ultranet line opening; the Reuters item concerns a Q3 renewables statistic and does not support the core facts.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Germany's energy transition boosted by first electricity highway",
+        "Renewables hit nearly two-thirds of Germany's power mix in Q3"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "The Frontiers source is a call for research topic submissions, not a study, and the New Scientist item is a teaser; neither supports a specific positive finding.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Non-drug approaches to preventing dementia now demonstrably effective",
+        "sunny chan"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 89077,
+    "output_tokens": 12078,
+    "cost_usd": 0.014946699999999999
+  },
+  "buttondown_id": "em_7td6maksxj82mv5hth3rh4mebp",
+  "sent_live": true
+}
