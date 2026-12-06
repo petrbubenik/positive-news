@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-06",
+  "note": "",
+  "stories": [
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Obnovitelné zdroje rostou navzdory neúspěchu klimatických jednání",
+      "summary_cs": "Zatímco klimatický summit OSN COP31 v Turecku skončil bez dohody o odklonu od fosilních paliv, obnovitelné zdroje dál rychle rostou. Podle zprávy vyrobily loni poprvé za více než století víc elektřiny než uhlí. Zájem o solární panely a elektromobily navíc posiluje energetická krize spojená s válkou v Íránu. Hlavními tahouny jsou větrné a solární elektrárny, jejichž výkon se v posledním desetiletí výrazně zvýšil.",
+      "region_cs": "Celosvětově",
+      "sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/video/renewable-energy-is-still-growing-globally-despite-failed-cop31-climate-talks-f6233950e10645a5be12d84b1e2e59d0"
+        }
+      ],
+      "original_titles": [
+        "Renewable energy is still growing globally, despite collapse of UN climate talks",
+        "Renewable energy is still growing globally, despite failed COP31 climate talks"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Nový Zéland vrací pobřežní rezervaci Māorům po 180 letech",
+      "summary_cs": "Novozélandská vláda předala rezervaci Kaiteretere na Jižním ostrově důvěrnickému fondu Te Here-ā-Nuku, který zastupuje potomky původních vlastníků půdy. Předání navazuje na zákon o takzvaných Nelsonských desetinách, který v srpnu prošel třetím čtením v parlamentu a vyřešil dlouhý spor o půdu v regionech Nelson, Tasman a Golden Bay. Celkem jde o zhruba 3068 hektarů a stát k tomu vyplatí 420 milionů novozélandských dolarů za pozemky, které vrátit nelze. Nároky sahají do 30. let 19. století, kdy Novozélandská společnost slíbila desetinu prodávané půdy domorodým obyvatelům.",
+      "region_cs": "Nový Zéland, Jižní ostrov",
+      "sources": [
+        {
+          "outlet": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/mori-landowners-in-new-zealand-were-promised-a-tenth-of-the-land-sold-for-a-colonial-settlement-more-than-180-years-later-a-coastal-reserve-has-been-returned-under-a-nz420-million-land-settlement/articleshow/136501042.cms"
+        },
+        {
+          "outlet": "RNZ",
+          "url": "https://www.msn.com/en-nz/news/other/significant-day-kaiteretere-reserve-returned-to-te-here-%C4%81-nuku-trust/ar-AA2izSSp"
+        }
+      ],
+      "original_titles": [
+        "New Zealand returns coastal reserve to Māori owners after 180 years in NZ$420m settlement",
+        "'Significant day': Kaiteretere reserve returned to Te Here-ā-Nuku Trust"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Mutace v přibližně pětině nádorů sdílejí společný mechanismus",
+      "summary_cs": "Vědci z Weill Cornell Medicine popsali, jak mutace v proteinovém komplexu BAF podporují růst nádorů u zhruba pětiny lidských rakovin, včetně lymfomu, rakoviny prsu, vaječníků či jater. Mutace způsobí, že regulační protein CTCF získá větší přístup k DNA a přeskupí její prostorovou strukturu, což mění aktivitu genů ve prospěch buněčného dělení. Při odstranění CTCF v experimentech na zvířecích modelech se škodlivé účinky zvrátily. Studie vyšla 28. října v časopise Nature a autoři považují CTCF a jeho partnerské proteiny za potenciální léčebné cíle, zatím však jde o základní výzkum.",
+      "region_cs": "Celosvětově",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm"
+        },
+        {
+          "outlet": "news.weill.cornell.edu",
+          "url": "https://news.weill.cornell.edu/news/2026/10/a-unifying-mechanism-for-cancer-driving-mutations"
+        }
+      ],
+      "original_titles": [
+        "One in five cancers may share the same hidden weakness",
+        "A family of mutations seen in about 20% of human cancers drives malignancy by changing the accessibility of genes to a particular regulatory protein, "
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Indický institut vyvinul test na méně známý typ HIV",
+      "summary_cs": "Indická rada pro lékařský výzkum ICMR prostřednictvím svého ústavu v Pune vyvinula specifický test pro odhalení HIV-2. Ten je vzácnější než HIV-1 a původní testy určené pro HIV-1 ho mohou přehlédnout. Přesnější diagnostika tak pomůže zachytit i infekce, které by jinak mohly zůstat nezjištěny. Ústav předá technologii indickým biotechnologickým firmám ke komercializaci. HIV-2 se přenáší stejně jako HIV-1, ale způsobuje pomalejší pokles imunitních buněk a šíří se méně rychle.",
+      "region_cs": "Indie",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/how-icmrs-hiv-2-testing-kit-helps-in-fight-against-infection-explained/article71778023.ece"
+        },
+        {
+          "outlet": "The Indian Express",
+          "url": "https://www.msn.com/en-in/health/diseases-and-conditions/icmr-develops-test-to-detect-lesser-known-type-of-hiv/ar-AA2ixHBb"
+        }
+      ],
+      "original_titles": [
+        "How ICMR’s HIV-2 testing kit helps in fight against infection | Explained",
+        "ICMR develops test to detect lesser-known type of HIV"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Dva Britové propuštěni z vězení ve SAE po 18 letech",
+      "summary_cs": "Podnikatel Ryan Cornelius, dnes 72letý, byl v roce 2008 zatčen v Dubaji kvůli podezření z podvodu spojeného s úvěrem od Dubajské islámské banky. Jeho obchodní partner Charles Ridley byl zadržen ve stejném roce. Po původním desetiletém trestu jim soud v roce 2018 na žádost banky prodloužil vězení o dalších dvacet let podle zákona přijatého po jejich zatčení. Propuštění vyjednali britští představitelé včetně ministra zahraničí Eda Milibanda, zatímco experti OSN označili Corneliusův případ za svévolné zadržení. Oba muži se vrátili domů.",
+      "region_cs": "Spojené arabské emiráty",
+      "sources": [
+        {
+          "outlet": "ABC News (US)",
+          "url": "https://abcnews.com/International/wireStory/2-british-men-detained-uae-18-years-released-138701074"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib"
+        }
+      ],
+      "original_titles": [
+        "2 British men detained in the UAE for 18 years released and returned home",
+        "British businessman released after 18 years’ imprisonment in Dubai"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": false,
+      "rejection_reason": "Only one news source (UN News) supports the core coverage figures. The primary source is an older Aceh feature on community-led monitoring and does not back the 45 to 66 per cent increase.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Indonesia: HIV treatment coverage jumps by nearly 50%",
+        "World AIDS Day 2025: Community-led monitoring helps increase access to HIV treatment in Aceh"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 3,
+      "published": false,
+      "rejection_reason": "Only one news source (NPR) reports the finding. The primary source is a generic MRC research group description that does not back the iguana gene result.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Could a new treatment for West Nile and dengue come from… iguanas?",
+        "Viruses and bacteria are significant causes of human disease. Our group investigates how these pathogens infect their hosts and how hosts attempt to d"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 75223,
+    "output_tokens": 12220,
+    "cost_usd": 0.0136323
+  },
+  "buttondown_id": "em_41h5w6p5809zbt33agzem23tm8",
+  "sent_live": true
+}
