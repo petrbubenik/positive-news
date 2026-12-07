@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-07",
+  "note": "",
+  "stories": [
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Nigérie je podle vlády zbavena eboly, po 42 dnech bez nového případu",
+      "summary_cs": "Nigérie oficiálně prohlásila, že je zbavena eboly. Ministr zdravotnictví Muhammad Ali Pate to oznámil v pondělí v Abuji, kde se zrovna konala globální konference o antimikrobiální rezistenci. Podle pravidel WHO se země může prohlásit za bez nákazy po 42 dnech bez nového případu. Jediná potvrzená pacientka, která přijela z Ugandy, byla v říjnu převezena do Švýcarska a uzdravila se. Všech 62 kontaktů prošlo 21denním sledováním bez onemocnění. Země tak zabránila dalšímu šíření viru a potvrdila úspěšnou kontrolu epidemie, která v Demokratické republice Kongo stále pokračuje. Generální ředitel WHO Tedros Adhanom Ghebreyesus to ocenil.",
+      "region_cs": "Nigérie",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss"
+        },
+        {
+          "outlet": "DW",
+          "url": "https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/nigeria-declared-ebola-free-after-no-new-cases-found"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "original_titles": [
+        "Government declares Nigeria Ebola-free after 42 days without infection",
+        "Nigeria is declared free of Ebola virus, WHO confirms",
+        "Nigeria declared Ebola-free after no new cases found",
+        "Nigeria declared free of Ebola after 42-day monitoring period"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Brazilští vědci zmapovali největší tropický mořský les na světě",
+      "summary_cs": "Brazilští vědci zmapovali podmořský les z mořských řas a dalších rostlin u pobřeží států Bahia a Espírito Santo. Podle studie zveřejněné v časopise Current Biology zabírá nejméně 14 500 kilometrů čtverečních a podle vědců jde o největší tropický mořský les na světě. Mapování trvalo téměř deset let a plocha by mohla být ještě větší, až 20 000 kilometrů čtverečních, protože severní hranice zatím nejsou přesně zjištěny. Vědci zdůrazňují, že tyto ekosystémy odstraňují uhlík z lidských emisí, a proto je třeba je chránit. Spolu s dříve objeveným Amazonským útesem ukazuje, jak málo ještě víme o brazilském moři.",
+      "region_cs": "Brazílie, pobřeží Atlantiku",
+      "sources": [
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.msn.com/en-gb/money/general/brazil-scientists-map-world-s-largest-tropical-marine-forest-off-its-coast/ar-AA2j2nl6"
+        }
+      ],
+      "original_titles": [
+        "Brazil scientists map world’s largest tropical marine forest off its coast",
+        "Brazil scientists map world’s largest tropical marine forest off its coast"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Norsko zpřísnilo průzkum ropy v Arktidě a rozšířilo ochranu ledového okraje",
+      "summary_cs": "Norská vláda v pondělí uzavřela rozpočtovou dohodu se Zelenými a dalšími partnery, která zpřísňuje těžbu ropy v Arktidě. Hranice ledového okraje, za níž je průzkum zakázán, se posunula směrem na jih, takže chráněná oblast je větší. Zelení souhlasili se snížením daně z nafty výměnou za tento ústupek, protože se obávali vyšších emisí. Dohoda nemění již otevřená arktická pole ani plánovaný ropný projekt Wisting společnosti Equinor, který by se stal nejsevernějším ropným polem na světě. Norský ropný průmysl ale kritizuje, že omezuje jeho budoucí perspektivy.",
+      "region_cs": "Norsko, Barentsovo moře",
+      "sources": [
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/norway-government-in-last-minute-budget-talks-to-avert-collapse"
+        },
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/norway-expands-barents-sea-drilling-zone-ban-as-part-of-budget-compromise"
+        }
+      ],
+      "original_titles": [
+        "Norway expands Barents Sea drilling zone ban as part of budget compromise",
+        "Norway's government limits future Arctic oil drilling to secure backing for budget"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Experimentální mRNA vakcína na dětskou rakovinu zmenšila nádory u myší o 70 %",
+      "summary_cs": "Vědci z irské univerzity RCSI vyvinuli experimentální mRNA vakcínu, která pomáhá imunitnímu systému rozpoznat buňky neuroblastomu, jednoho z nejnebezpečnějších dětských nádorů. V pokusech na myších oddálila vakcína vznik nádorů o 10 až 11 dní a jejich velikost zmenšila o 70 procent. Neuroblastom tvoří přibližně 15 procent úmrtí na dětské rakoviny a 80 procent pacientů na dostupnou léčbu nereaguje. Vakcína cílí na protein GPC2, který se nachází i u některých dalších typů rakoviny. Zatím nebyla testována na lidech, takže jde o první krok k možné nové léčbě.",
+      "region_cs": "Irsko",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm"
+        },
+        {
+          "outlet": "Studie: Molecular Therapy Oncology",
+          "url": "https://doi.org/10.1016/j.omton.2026.201244"
+        }
+      ],
+      "original_titles": [
+        "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
+        "mRNA vaccination using peptide nanoparticles triggers a strong immune response against endogenous GPC2 in a murine neuroblastoma model"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Sources are teasers only and the framing is mainly about challenges to implementation; the positive news is not clearly established.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "India’s Quota for Women in Parliament to Test History of Inequality",
+        "India votes to expand Parliament, reserving a third of seats for women"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Kalifornie obnovila populaci původního pstruha v potoku Silver Creek",
+      "summary_cs": "Kalifornští ochránci přírody úspěšně obnovili populaci původního pstruha Lahontanova v potoku Silver Creek v okrese Mono. Potok byl pro rybaření uzavřen už v roce 1993, kdy se začalo s odstraňováním invazivního pstruha potočního, ten se však i přes více než 100 000 vylovených ryb udržel. Od roku 2020 proto biologové dočasně odváděli vodu z jednotlivých úseků a pstruhy hledali ručně. Výsledkem je více než 6 000 dospělých pstruhů původního druhu, které se v obnoveném úseku dlouhém zhruba 16 kilometrů rozmnožují. Od roku 2024 nebyl zjištěn žádný invazivní pstruh, a rybolov by se tak mohl po více než třiceti letech znovu otevřít.",
+      "region_cs": "USA, Kalifornie",
+      "sources": [
+        {
+          "outlet": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/science/nature/california-closed-a-mountain-creek-to-fishing-in-1993-and-removed-more-than-100000-invasive-trout-three-decades-later-an-estimated-6000-adult-native-trout-are-thriving-across-10-miles-of-restored-habitat/articleshow/136506896.cms"
+        },
+        {
+          "outlet": "wildlife.ca.gov",
+          "url": "https://wildlife.ca.gov/News/Archive/historic-effort-recovers-native-lahontan-cutthroat-trout-within-silver-creek"
+        }
+      ],
+      "original_titles": [
+        "California closed a mountain creek in 1993 and removed more than 100,000 invasive trout",
+        "News Archive"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Old news resurfacing: the underlying Journal of Clinical Investigation paper was published 2026-10-13, about two months before the press coverage dated December 2026.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Diabetes drug reveals a surprising way to protect against heart attacks and strokes",
+        "SGLT1/2 inhibitor sotagliflozin, but not SGLT2-selective inhibitor empagliflozin, attenuates platelet activation and thrombosis"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 82180,
+    "output_tokens": 15669,
+    "cost_usd": 0.016052499999999997
+  },
+  "buttondown_id": "em_55h2rzw4wr9g0anzhx4h6h9yve",
+  "sent_live": true
+}
