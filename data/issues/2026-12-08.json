@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-08",
+  "note": "",
+  "stories": [
+    {
+      "topic": "nature",
+      "impact": 7,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Ozonová díra nad Antarktidou se uzavřela, úbytek ozonu byl zhruba průměrný",
+      "summary_cs": "Ozonová díra nad Antarktidou se 5. prosince uzavřela, potvrdila služba Copernicus. V září dosáhla rozlohy přes 27 milionů kilometrů čtverečních, což patřilo k největším zaznamenaným. Množství ozonu, které se letos ztratilo, však bylo zhruba průměrné. Vědci to připisují silnému polárnímu víru a nikoli novým emisím. Podle Copernicu jde o povzbudivý signál, že celosvětové kroky k vyřazení látek poškozujících ozonovou vrstvu fungují. Evropská komise odhaduje, že se ozonová vrstva nad Antarktidou vrátí k hodnotám z roku 1980 do roku 2066.",
+      "region_cs": "Antarktida",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/encouraging-sign-antarcticas-near-record-ozone-hole-closes-as-the-polar-vortex-weakens"
+        },
+        {
+          "outlet": "science.nasa.gov",
+          "url": "https://science.nasa.gov/earth/2026-ozone-hole"
+        }
+      ],
+      "original_titles": [
+        "‘Encouraging sign’: Antarctica’s near-record ozone hole closes as the polar vortex weakens",
+        "Earth’s protective ozone layer remains on track for long-term recovery, despite atmospheric conditions that contributed to a larger Antarctic ozone ho"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Ochránci přírody vysvobodili z bažiny devět bizonů",
+      "summary_cs": "Devět evropských bizonů uvízlo v hluboké bažině v polském regionu Západní Pomořansko. V pondělí je zachránili ochránci přírody ze spolku ZTP pomocí lan, navijáku a teleskopického nakladače. Bizon evropský je největší suchozemský savec Evropy. Po vysvobození zvířata odešla z bahna bez další pomoci. Snímek jednoho z ochránců, který vyprošťuje bizona, se přes noc rozšířil po sociálních sítích.",
+      "region_cs": "Polsko, Západní Pomořansko",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/dramatic-rescue-of-giant-bison-trapped-in-polish-swamp?traffic_source=rss"
+        },
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/nine-bison-hauled-to-safety-after-getting-trapped-in-polish-bog"
+        }
+      ],
+      "original_titles": [
+        "Dramatic rescue of giant bison trapped in Polish swamp",
+        "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
+        "Nine bison hauled to safety after getting trapped in Polish bog"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Mexiko zvýší minimální mzdu o 10,5 procenta",
+      "summary_cs": "Mexická prezidentka Claudia Sheinbaum oznámila zvýšení minimální mzdy pro příští rok o 10,5 procenta. Měsíční minimum se tak zvedne na 10 588,65 pesa, tedy zhruba na 535 dolarů. Podle agentury France 24 se Mexiko díky tomu zařadí na páté místo v Latinské Americe, za Kostariku, Panamu, Uruguay a Chile. Oznámení přišlo v pondělí 7. prosince. Druhá největší ekonomika Latinské Ameriky tak zlepšuje příjmy nejhůře placených pracovníků.",
+      "region_cs": "Mexiko",
+      "sources": [
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/video/20261208-mexico-president-announces-minimum-wage-hike-of-10-5"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.msn.com/en-us/news/other/mexico-announces-105-minimum-wage-increase-for-2027/ar-AA2j2sXO"
+        }
+      ],
+      "original_titles": [
+        "Mexico president announces minimum wage hike of 10.5%",
+        "Mexico announces 10.5% minimum wage increase for 2027"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Only one source (Mongabay) covers the Wildlife Justice Commission report; the WWF page is general jaguar background and does not support the core finding.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+        "Jaguars used to be found from the south-west USA, throughout South America to the central-southern part of Argentina. Now, they’ve been virtually elim"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Laurene Powell Jobsová vloží miliardy dolarů do boje s klimatickou změnou",
+      "summary_cs": "Laurene Powell Jobsová, vdova po zakladateli Applu Stevu Jobsovi, plánuje v příštích deseti letech utratit přes 3,4 miliardy dolarů na boj proti klimatické změně. Prostřednictvím nadace Waverley Street Foundation chce podporovat čistou energii a udržitelné zemědělství. Od dubna ji povede Lisa P. Jackson, dřívější šéfka americké agentury EPA. Nadace v roce 2024 rozdala 282 milionů dolarů, mimo jiné na projekty v Brazílii a Indii. Powell Jobsová zároveň vyzvala filantropy, kteří se od tématu odklonili, aby se k němu vrátili.",
+      "region_cs": "Celosvětově, USA",
+      "sources": [
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/united-states/apple-heir-laurene-powell-jobs-to-spend-billions-to-fight-global-warming"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html"
+        }
+      ],
+      "original_titles": [
+        "Apple heir Laurene Powell Jobs to spend billions to fight global warming",
+        "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Framing is mixed rather than genuinely positive: the permission comes with police-imposed conditions, including wearing a hijab, so the good news is limited.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Iran ends legal limbo for women who use motorcycles",
+        "Iran says women can ride motorcycles - but only if they wear a hijab"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only one news source (Mongabay); the Seoul government page is an older generic release that does not back the 2026 otter count.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Seoul welcomes back growing number of otters after habitat rehabilitation",
+        "Find services, policies, and city news"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 93606,
+    "output_tokens": 11514,
+    "cost_usd": 0.0151176
+  },
+  "buttondown_id": "em_77yw034e1b8wcb3akw2rpaycwc",
+  "sent_live": true
+}
