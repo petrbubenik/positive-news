@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-11",
+  "note": "",
+  "stories": [
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Sondy BepiColombo se po osmi letech dostaly na oběžnou dráhu kolem Merkuru",
+      "summary_cs": "Evropská vesmírná agentura ESA a japonská JAXA oznámily historický milník mise BepiColombo. Po osmi letech cesty se 9. prosince oddělily dvě sondy, evropský Mercury Planetary Orbiter a japonský Mio, které nyní obíhají Merkur samostatně, přibližně 8 847 kilometrů nad jeho povrchem. Dvojice sond bude měřit současně z různých míst, což vědcům umožní lépe poznat magnetické pole planety, ukryté zásoby vodního ledu i vznik kamenných planet, včetně Země.",
+      "region_cs": "Vesmír, Merkur",
+      "sources": [
+        {
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/10/bepicolombo-mission-puts-probes-mercurys-orbit-after-8-year-journey/"
+        },
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"
+        }
+      ],
+      "original_titles": [
+        "After eight years in space, two spacecraft make history at Mercury",
+        "After 8-year journey, a pair of probes can start unlocking Mercury’s mysteries"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Perorální lék edaravon výrazně zlepšil zotavení po mozkové mrtvici",
+      "summary_cs": "Čínští vědci ve fázi 3 klinické studie ERASE-STROKE ověřili, že perorální lék edaravon podávaný brzy po mozkové mrtvici a déle než dosud zlepšuje zotavení pacientů. Studie zahrnula 614 pacientů ve 40 nemocnicích v Číně. Po 90 dnech mělo 65,4 procenta léčených lehké nebo žádné postižení oproti 47,1 procenta pacientů s placebem. Závažných nežádoucích účinků nebylo významně více. Lék může pomoci i tam, kde pacienti nemají přístup k léčbám obnovujícím průtok krve.",
+      "region_cs": "Čína",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
+        },
+        {
+          "outlet": "Studie: Science Bulletin",
+          "url": "https://doi.org/10.1016/j.scib.2026.08.038"
+        }
+      ],
+      "original_titles": [
+        "A simple pill could dramatically improve recovery after a stroke",
+        "Early and prolonged oral edaravone for neuroprotection in acute ischemic stroke: the ERASE-STROKE randomized controlled phase 3 trial"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Keňanka odsouzená k bičování se po zrušení rozsudku vrátila domů",
+      "summary_cs": "Keňanka Esther Wanja Muthoni se vrátila domů poté, co saúdskoarabský soud zrušil rozsudek 100 ran bičem. Čtyřicetiletá žena, která v Saúdské Arábii pracovala jako hospodyně a chůva, byla odsouzena za to, že porodila dítě mimo manželství. Rozhodnutí soudu ukončilo její těžkou situaci a umožnilo jí návrat do Keni. O případu informovaly světové deníky včetně The New York Times a Hindustan Times.",
+      "region_cs": "Saúdská Arábie, Keňa",
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "url": "https://www.msn.com/en-in/news/world/kenyan-woman-returns-home-after-saudi-arabia-overturns-100-lashings-ruling-report/ar-AA2jlWrT"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html"
+        }
+      ],
+      "original_titles": [
+        "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
+        "Kenyan woman returns home after Saudi Arabia overturns 100 lashings ruling: Report"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Rusko a Ukrajina souhlasily s novoročním příměřím a výměnou 3404 vězňů",
+      "summary_cs": "Donald Trump oznámil, že ruský prezident Vladimir Putin souhlasil s dvěma svátečními příměřími na Ukrajině, a to od 31. prosince do 2. ledna a od 6. do 8. ledna. Ukrajinský prezident Volodymyr Zelenskyj je podpořil a Kreml dohodu potvrdil. Zároveň byla dokončena výměna 3404 vězňů, 1702 z každé strany, která má proběhnout kolem 15. a 16. prosince. Trump doufá, že příměří otevře cestu k trvalému míru, zatím jde však o dočasný krok.",
+      "region_cs": "Ukrajina, Rusko",
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+        },
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
+        },
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
+        },
+        {
+          "outlet": "DW",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+        },
+        {
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+        },
+        {
+          "outlet": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/us/trump-putin-speak-russia-agrees-to-ukraine-holiday-truce-3404-prisoners-to-be-exchanged/articleshow/136664168.cms"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine"
+        },
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"
+        },
+        {
+          "outlet": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/11/senior-ukrainian-general-among-four-killed-in-kyiv-car-bombing/"
+        },
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire"
+        }
+      ],
+      "original_titles": [
+        "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+        "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+        "Ukraine-Russia war latest: Trump says Putin agrees to holiday ceasefire after Moscow kills 25 in strikes on Kyiv",
+        "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+        "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+        "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+        "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call",
+        "Trump says Putin agreed to holiday ceasefire with Ukraine",
+        "Trump says Putin has agreed to holiday ceasefires in Ukraine",
+        "Trump and Putin agree to Ukraine war holiday ceasefires and major prisoner swap",
+        "Trump, Putin speak: Russia agrees to Ukraine holiday truce; exchange 3,404 prisoners",
+        "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+        "Trump says Putin agrees to holiday truce as Zelenskyy backs ceasefire",
+        "Trump says Putin has agreed to ‘Christmas ceasefire’ as Russian strike on Ukraine bus kills 25",
+        "Russia's Putin agrees to a holiday ceasefire in Ukraine"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Mass kidnapping story; the rescue of 11 students is only a partial, minor positive while 14 children remain held.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Nigeria police rescue 11 of 25 students kidnapped from Kogi schools",
+        "Nigeria police rescue 11 of 25 students kidnapped from Kogi schools"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Coverage is mostly critical of the government maternity plans; the positive elements are tentative policy proposals rather than genuinely positive news.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Maternity changes 'sticking plaster over real causes'",
+        "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+        "Health secretary pledges £70m to help end maternity care inequalities within 10 years"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Retrospective about the December 2025 Bondi terror attack; not a new positive event and largely old news resurfacing.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "How Australia's worst terror attack changed the future of surf lifesaving",
+        "In 1938 a deadly wave spurred Bondi lifesavers into action. In 2025 it was the sound of gunfire"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 109854,
+    "output_tokens": 12351,
+    "cost_usd": 0.0171609
+  },
+  "buttondown_id": "em_4e06ezmz2t9q3rs5pjmng1y4er",
+  "sent_live": true
+}
