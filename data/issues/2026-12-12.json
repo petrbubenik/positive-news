@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-12",
+  "note": "",
+  "stories": [
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "FDA schválila pilulku Foundayo pro dospělé s diabetem 2. typu",
+      "summary_cs": "Americký úřad FDA schválil pilulku Foundayo od firmy Eli Lilly, jejíž účinnou látkou je orforglipron, k léčbě dospělých s diabetem 2. typu. Jde o perorální lék ze třídy GLP-1, který se užívá jednou denně a má doplnit nízkokalorickou dietu a více pohybu. Schválení se opírá o pět klinických studií, v nichž pacienti na Foundayo dosáhli nižší průměrné hladiny cukru v krvi než ti na placebu či jiných léčbách. Lék je už schválen na obezitu, nové využití otevírá širší trh s úhradami pojišťoven. Lilly tak posiluje konkurenční boj s firmou Novo Nordisk v oblasti tablet proti cukrovce a obezitě.",
+      "region_cs": "USA",
+      "sources": [
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/united-states/us-fda-approves-lillys-foundayo-pill-for-adults-with-type-2-diabetes"
+        },
+        {
+          "outlet": "The Wall Street Journal",
+          "url": "https://www.msn.com/en-us/news/other/eli-lilly-s-glp-1-pill-wins-approval-for-type-2-diabetes/ar-AA2jmUN3"
+        }
+      ],
+      "original_titles": [
+        "US FDA approves Lilly’s Foundayo pill for adults with Type 2 diabetes",
+        "Eli Lilly’s GLP-1 Pill Wins Approval for Type 2 Diabetes"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Experimentální látka dokáže u stárnoucích myší posílit kosti",
+      "summary_cs": "Vědci z Kalifornské univerzity v San Diegu testovali u myší stárnoucích zhruba na úroveň sedmdesátiletých lidí sloučeninu nitrosyl-kobinamid, která uvolňuje oxid dusnatý. Po třech měsících měly samci v stehenní kosti o více než 50 procent houbovité kosti víc než neléčená zvířata a jejich kosti byly pevnější. Látka zároveň snížila poškození DNA a známky buněčného stárnutí v kostotvorných buňkách. Výsledky, publikované v časopise Bone Research, naznačují nový přístup k léčbě osteoporózy, který by podporoval tvorbu nové kosti, nikoli jen zpomalení jejího úbytku. Na lidech zatím léčba testována nebyla.",
+      "region_cs": "USA, Kalifornie",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
+        },
+        {
+          "outlet": "Studie: Bone Research",
+          "url": "https://doi.org/10.1038/s41413-026-00586-6"
+        }
+      ],
+      "original_titles": [
+        "Scientists discover a way to rebuild aging bones and slow bone loss",
+        "Protein kinase G activation prevents osteoblast senescence and age-dependent osteoporosis"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 3,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Death Valley po rekordních deštích opět ukrývá historické jezero",
+      "summary_cs": "Národní park Death Valley v Kalifornii se po rekordních deštích tohoto měsíce proměnil. Solné pláně o rozloze zhruba 500 kilometrů čtverečních pokryl mělký Lake Manly, historické jezero, které se v parku objevuje jen během extrémně vlhkých období. Dříve vyprahlá a popraskaná půda se tak změnila ve stříbrné zrcadlo obklopené horami. Jezero, které kdysi zabíralo prostor dnešního parku, se vrátilo díky bouřím, jež přinesly výjimečné srážky. Jde o vzácný přírodní jev, který přitahuje pozornost návštěvníků i vědců.",
+      "region_cs": "USA, Kalifornie",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/science/environment/ephemeral-lake-manly-reemerges-death-valley-rcna614125"
+        }
+      ],
+      "original_titles": [
+        "Death Valley gleams as an ancient lake reappears after record rainfall",
+        "Rare, ephemeral lake re-emerges in Death Valley"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Although the baby survived an emergency C-section, the story centres on an airstrike that killed both parents, so the good news is a minor detail rather than genuinely positive.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Gaza baby saved by C-section after Israeli airstrike kills mother",
+        "Baby delivered alive after Israeli strike kills his parents in Gaza",
+        "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+        "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+        "Baby delivered by C-section after mother dies in Israeli strike, Gaza medics say",
+        "Gaza doctors save baby delivered from mother killed in Israeli air strike"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "The coverage is framed mainly around a burning Amazon and a 'climate war'; the positive angle of volunteer firefighters is not strong enough to make it genuinely positive news.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
+        "In Brazil’s burning Amazon, residents take a growing role in fighting fires"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 3,
+      "published": false,
+      "rejection_reason": "Only one news source reports Benin's ranking; the primary Nature abstract describes the index framework and does not support the specific Benin result.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Benin outperforms nearly all industrialized nations on new Nature Index",
+        "Abstract"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 3,
+      "published": false,
+      "rejection_reason": "Only one news source covers the rescue centre and study; the other source is a 2012 taxonomy paper on a different topic and does not support the core facts.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status",
+        "Taxonomy of the B ornean Slow Loris, With New Species N ycticebus kayan (Primates, Lorisidae)"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 84014,
+    "output_tokens": 12351,
+    "cost_usd": 0.014576900000000002
+  },
+  "buttondown_id": "em_04r125wrp0846sh5r4127sndrf",
+  "sent_live": true
+}
