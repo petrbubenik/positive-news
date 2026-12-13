@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-13",
+  "note": "",
+  "stories": [
+    {
+      "topic": "science_health",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Vědci odhalili kompletní recept na výrobu léku proti rakovině taxolu",
+      "summary_cs": "Vědci z Kodaňské univerzity popsali úplný biologický postup, jakým tis přirozeně vytváří taxol, léčivo používané proti rakovině prsu, vaječníků nebo plic. Dosud se výroba opírala o složité a nákladné chemické kroky. Tým do tabákové rostliny Nicotiana benthamiana přenesl více než dvacet genů z tisu a rostliny produkovaly taxol v množství srovnatelném s přírodním zdrojem. Dalším krokem je trvale začlenit tyto geny do genomu rostlin, což je nutné pro výrobu ve velkém například ve sklenících. Studie vyšla v časopise Nature Chemical Biology.",
+      "region_cs": "Dánsko, celosvětově",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+        },
+        {
+          "outlet": "Studie: Nature Chemical Biology",
+          "url": "https://doi.org/10.1038/s41589-026-02376-x"
+        }
+      ],
+      "original_titles": [
+        "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+        "Complete biosynthesis and production of paclitaxel in a plant host"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Mixed news rather than genuinely positive: the projected 0.4% fall in fossil emissions is partly due to the Iran-conflict energy shock, total CO2 emissions still rise and the remaining carbon budget is shrinking.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Global fossil fuel emissions are finally falling, but there’s a catch",
+        "Global Carbon Budget 2026"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Primarily a crisis story about Amazon wildfires; the volunteer-brigade angle is a minor positive detail and the sources are teasers only.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
+        "In Brazil’s burning Amazon, residents take a growing role in fighting fires"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 3,
+      "published": false,
+      "rejection_reason": "Sources conflict on core identifiers (T37 in most reports versus GFD22 in BBC, plus differing accounts of the tiger's past attacks), and the story is mainly a containment episode whose positive outcome is a minor detail.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
+        "Rescuers capture an elusive tiger after frustrating 8-day search in southern India",
+        "\"Man-eater\" tiger captured in India after 8-day search",
+        "Indian officials capture elusive tiger after frustrating eight-day search",
+        "Rescuers capture elusive tiger after frustrating 8-day search in southern India",
+        "India: Escaped tiger recaptured after days on the loose",
+        "Escaped tiger recaptured alive in India after a week on loose"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 3,
+      "published": false,
+      "rejection_reason": "Only one news source supports the story; the whitehouse.gov proclamation concerns travel restrictions and does not back the feature, and the overall tone is not clearly positive.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+        "RESTRICTING THE ENTRY OF FOREIGN NATIONALS TO PROTECT THE UNITED STATES FROM FOREIGN TERRORISTS AND OTHER NATIONAL SECURITY AND PUBLIC SAFETY THREATS"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 71777,
+    "output_tokens": 8101,
+    "cost_usd": 0.0112282
+  },
+  "buttondown_id": "em_385dpvns3h8t1vb4p6fm51j2yn",
+  "sent_live": true
+}
