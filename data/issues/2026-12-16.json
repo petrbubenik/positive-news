@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-16",
+  "note": "",
+  "stories": [
+    {
+      "topic": "people",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "MacKenzie Scott daruje Feeding America rekordní miliardu dolarů",
+      "summary_cs": "Filantropka MacKenzie Scott, bývalá manželka Jeffa Bezose, věnovala síti Feeding America miliardu dolarů. Jde o nejvyšší dar, který tato nezisková organizace kdy dostala, a o největší veřejně známou částku, kterou Scottová dosud rozdala. Peníze půjdou bez omezení více než 250 potravinovým bankám a dalším partnerům, kteří pomáhají lidem s hladem. Organizace navíc dostane dalších 75 milionů dolarů. Newyorská City Harvest z daru obdrží 8,5 milionu dolarů a plánuje rozdat dalších 50 milionů liber potravin.",
+      "region_cs": "USA",
+      "sources": [
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/mackenzie-scott-feeding-america-jeff-bezos-b3103626.html"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html"
+        }
+      ],
+      "original_titles": [
+        "Jeff Bezos’ ex-wife MacKenzie Scott makes her biggest known donation of $1 billion",
+        "MacKenzie Scott Gives Record $1 Billion to Feeding America"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Jihoafrický soud zpřísnil výklad souhlasu při znásilnění",
+      "summary_cs": "Nejvyšší soud Jihoafrické republiky rozhodl, že části zákona o sexuálních deliktech jsou protiústavní. Obviněný se podle něj nemůže vyhnout odsouzení jen tím, že předpokládal souhlas oběti. Případ se týkal ženy, která při útoku zamrzla a nemohla se bránit ani křičet. Soud zdůraznil, že absence fyzického odporu souhlas neznamená. Parlament má dva roky na úpravu zákona. Ochránci práv žen rozhodnutí označili za důležitý krok, i když země stále čelí vysoké míře násilí vůči ženám.",
+      "region_cs": "Jihoafrická republika",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.msn.com/en-us/news/other/south-africa-s-top-court-strikes-down-rape-law-loophole-over-consent/ar-AA2jB40P"
+        }
+      ],
+      "original_titles": [
+        "South Africa's top court strikes down rape law in landmark ruling on consent",
+        "South Africa's top court strikes down rape law loophole over consent"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Nadace OpenAI věnuje 200 milionů dolarů na boj s tuberkulózou a úmrtím dětí",
+      "summary_cs": "Nadace OpenAI, která řídí společnost OpenAI, vyčlenila 200 milionů dolarů na výzkum tuberkulózy a úmrtnosti novorozenců. Největší grant ve výši 77,2 milionu dolarů půjde Univerzitě v Kapském Městě na vakcíny proti TB, včetně kandidátů navržených pomocí umělé inteligence. Northwestern University v USA dostane 37,4 milionu dolarů na systém včasného varování pro novorozence ohrožené zdravotními problémy. Program se zaměřuje hlavně na země s nízkými a středními příjmy. Tuberkulóza ročně zabije přes milion lidí.",
+      "region_cs": "Celosvětově, Jihoafrická republika, USA",
+      "sources": [
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths"
+        },
+        {
+          "outlet": "Science (AAAS)",
+          "url": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research"
+        }
+      ],
+      "original_titles": [
+        "OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths",
+        "OpenAI Foundation emerges as a major funder of biomedical research"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "science_health",
+      "impact": 8,
+      "published": false,
+      "rejection_reason": "Only one source (UN News) reports Bhutan's malaria-free certification. The WHO World Malaria Report article covers global malaria figures and does not confirm the Bhutan news.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Bhutan certified malaria-free by WHO",
+        "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Rusko a Ukrajina vyměnily dva tisíce zajatců, největší výměnu za celou válku",
+      "summary_cs": "Rusko a Ukrajina si ve středu vyměnily dalších 502 zajatců na každé straně, po včerejších 500 zajatcích. Dvoudenní výměna v Bělorusku, kterou zprostředkovali američtí vyslanci Steve Witkoff a Jared Kushner, tak vrátila domů zhruba dva tisíce lidí a je největší za téměř pětiletou válku. Někteří propuštění byli zajati už v roce 2022 nebo se vracejí po těžkých zraněních. Obě strany plánují do konce roku další výměnu asi 700 lidí. Mírová jednání však stále váznou a spory o území zůstávají.",
+      "region_cs": "Rusko, Ukrajina, Bělorusko",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/europe/russia-and-ukraine-exchange-1004-prisoners-in-biggest-swap-of-nearly-five-year-war/articleshow/136796279.cms"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+        },
+        {
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-17/russia-ukraine-prisoner-swap-kushner-witkoff-trump/107509572"
+        },
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-prisoner-exchange-kushner-witkoff-belarus-trump-putin-rcna614871"
+        },
+        {
+          "outlet": "DW",
+          "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378341/kushner-hails-great-breakthrough-russia-ukraine-exchange-3400-pows"
+        },
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/us-envoys-arrive-in-belarus-for-second-day-of-major-prisoner-swap"
+        },
+        {
+          "outlet": "ABC News (US)",
+          "url": "https://abcnews.com/International/wireStory/biggest-prisoner-swap-russia-ukraine-war-expected-place-138933195"
+        },
+        {
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
+        },
+        {
+          "outlet": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/"
+        }
+      ],
+      "original_titles": [
+        "Russia and Ukraine exchange 1,004 prisoners in biggest swap of nearly five-year war",
+        "Prisoner swap begins between Russia and Ukraine",
+        "Trump envoys visit latest POW swap between Russia and Ukraine",
+        "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+        "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "Emotional return home for Ukrainian soldiers after prisoner swap with Russia",
+        "Ukraine-Russia prisoner exchange ends in Belarus overseen by US envoys",
+        "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine",
+        "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+        "Russia-Ukraine prisoner exchange continues with 3,404 releases planned",
+        "Kushner hails ‘great breakthrough’ as Russia, Ukraine exchange more POWs",
+        "Ukraine and Russia swop 1,000 more prisoners under gaze of Witkoff and Kushner",
+        "Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side",
+        "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+        "Russia and Ukraine Swap Record Number of POWs",
+        "Ukraine and Russia begin biggest prisoner swap since 2022 invasion",
+        "Watch: Crowds cross border in major Ukraine-Russia prisoner swap"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Venezuela propouští více než tisíc lidí zadržovaných kvůli protestům",
+      "summary_cs": "Prozatímní venezuelská prezidentka Delcy Rodríguezová vyhlásila milost pro více než tisíc lidí, z nichž většina byla zadržena kvůli protivládním protestům. Více než 300 z nich bylo ve vězení, ostatní ve vazbě nebo v domácím vězení. Na svobodu se první den dostalo 141 osob. Rodríguezová milost označila za největší v dějinách země. Americký ministr zahraničí Marco Rubio ji uvítal jako krok k trvalému smíření. Obhájci lidských práv však upozorňují, že represivní systém zůstává zachován.",
+      "region_cs": "Venezuela",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+        },
+        {
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/"
+        }
+      ],
+      "original_titles": [
+        "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+        "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+        "Venezuela pardons more than 1,000 people detained over political protests",
+        "Venezuela’s acting president announces sweeping pardon of more than 1,000 people"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Mainly about continuing pollution and regulatory failure; the court's closure order is not yet enforced, so the good news is not genuinely positive enough. The second source is a political teaser.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Supreme Court slams Tamil Nadu pollution board, orders immediate closure of 198 tanneries polluting Palar river",
+        "Anbumani slams Tamil Nadu govt, TNPCB after Supreme Court orders closure of 198 tanneries along Palar river"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 104833,
+    "output_tokens": 12907,
+    "cost_usd": 0.016936800000000002
+  },
+  "buttondown_id": "em_75e0zh2ykq8sqvatbxq2h8e0kc",
+  "sent_live": true
+}
