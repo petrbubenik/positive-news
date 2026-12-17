@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-17",
+  "note": "",
+  "stories": [
+    {
+      "topic": "science_health",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Čínští vědci posunuli rekord v supravodivosti téměř k pokojové teplotě",
+      "summary_cs": "Dva nezávislé týmy z Univerzity Jilin v Číně dosáhly supravodivosti materiálu při teplotě nad 270 kelvinů, tedy přibližně –3 °C, a překonaly tak dosavadní rekord z roku 2019. Materiál tvoří vodík, lanthan a skandium a supravodivým se stává pouze při tlaku vyšším než dva miliony atmosfér, sevřený mezi diamanty. Výsledky, publikované v časopise Nature, potvrdil i třetí tým z Mohuče a Hamburku, jehož osm z devíti vzorků bylo supravodivých. Vědci tak získali nové poznatky pro hledání materiálů, které by fungovaly za nižšího tlaku a mohly by jednou najít využití třeba v energetických kabelech.",
+      "region_cs": "Čína",
+      "sources": [
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/science/room-temperature-superconductor-china-breakthrough-b3104327.html"
+        },
+        {
+          "outlet": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/scientists-just-set-a-new-superconductivity-record/"
+        },
+        {
+          "outlet": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03861-y"
+        }
+      ],
+      "original_titles": [
+        "Chinese scientists make major breakthrough in pursuit of superconductor ‘holy grail’",
+        "Scientists just set a new superconductivity record",
+        "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+        "Superconductors achieve temperature milestone after decades",
+        "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+        "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+        "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "V půdě z kanadského pole objevili silné antibiotikum proti tuberkulóze",
+      "summary_cs": "Kanadští vědci z McMasterovy univerzity izolovali z půdy vzorku z pole farmáře v provincii Saskatchewan nový antibiotický přípravek, který nazvali saskemycin. V laboratorních testech je výrazně účinný proti bakterii způsobující tuberkulózu a příbuzným mykobakteriím, a to i v koncentracích mnohem nižších než u antibiotika amikacin. Zároveň nepoškozoval lidské buňky ani běžné bakterie z lidské mikroflóry. Látka působí na dosud nevyužívané místo na ribozomu bakterie, takže by mohla pomoci i proti kmenům odolným vůči současným lékům. Další krok je testování na zvířatech.",
+      "region_cs": "Kanada, Saskatchewan",
+      "sources": [
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/science/canada-tuberculosis-antibiotics-soil-nature-b3104113.html"
+        },
+        {
+          "outlet": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04104-w"
+        }
+      ],
+      "original_titles": [
+        "Antibiotic found in farmer’s soil offers hope in fight against deadly tuberculosis",
+        "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
+        "A selective antimycobacterial agent targeting a unique site on the ribosome"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "V brazilském Pantanalu vznikly nová refugia pro jaguáry",
+      "summary_cs": "Brazilský stát Mato Grosso vyhlásil 10. prosince dvě nová chráněná území pro jaguáry v oblasti Pantanalu. Zaplňují poslední mezeru v chráněném koridoru o rozloze 3,5 milionu hektarů, který přechází přes hranici do Bolívie. Větší refugium Onça-Pintada I má 35 374 hektarů a bude spravovat státní environmentální úřad; menší o rozloze 8 810 hektarů zůstává ve vlastnictví neziskové organizace Panthera Brasil. Lov, odlesňování i používání pesticidů jsou v oblasti zakázány. Na vytvoření refugií se složili dárci částkou 15 milionů dolarů.",
+      "region_cs": "Brazílie, Pantanal",
+      "sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/"
+        },
+        {
+          "outlet": "The Washington Post",
+          "url": "https://www.msn.com/en-us/news/other/a-new-83-million-acre-wildlife-reserve-hopes-to-protect-brazil-s-jaguars/vi-AA2jylos"
+        }
+      ],
+      "original_titles": [
+        "New jaguar refuge in Brazil’s Pantanal closes major gap in habitat corridor",
+        "A new 8.3 million-acre wildlife reserve hopes to protect Brazil’s jaguars"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": false,
+      "rejection_reason": "Only one source (UN News) reports Bhutan's malaria-free certification; the primary WHO report covers global malaria progress and does not mention Bhutan's certification.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Bhutan certified malaria-free by WHO",
+        "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Core facts (2025 global deforestation drop, record-low Brazilian rates) are supported only by the Mongabay review; the EU regulation primary source is only loosely related. The overview is also mixed, with major negative developments.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "The year in rainforests 2026",
+        "The EU Deforestation Regulation (EUDR) aims to reduce the EU’s contribution to global deforestation, forest degradation, greenhouse gas emissions, and"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Both sources are teaser-only snippets, too thin to support a substantive summary and a readable news article for the read-more link.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
+        "Trump administration backs clean geothermal power with $4.3-billion loan"
+      ]
+    },
+    {
+      "topic": "tech",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "A regulatory fine against TikTok that the company contests and plans to appeal; not genuinely positive news.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+        "TikTok fined €1.9bn and told to stop 'addictive features'",
+        "EU hits TikTok hit with record 1.9 billion euro fine for breaching its digital rules",
+        "TikTok fined record £1.6bn by EU"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 110560,
+    "output_tokens": 13962,
+    "cost_usd": 0.018037
+  },
+  "buttondown_id": "em_5eep0htam289qb2p6xv99hmaa2",
+  "sent_live": true
+}
