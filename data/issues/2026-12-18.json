@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-18",
+  "note": "",
+  "stories": [
+    {
+      "topic": "nature",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Miliardář věnoval skotské charitě pozemky za 40 milionů liber",
+      "summary_cs": "Skotská charita na ochranu přírody Scottish Wildlife Trust dostala od finančníka Alexe Gerka pozemky v hodnotě 40 milionů liber. Jde o tři horské statky poblíž Ullapoolu na severozápadě Skotské vysočiny, tedy zhruba 60 čtverečních mil hor, rašelinišť a jezer. Charita se jedná o svůj největší dar v historii. Chce na území obnovit lesy, rašeliniště a lososí řeky a vytvořit jednu z největších divočinových rezervací Spojeného království.",
+      "region_cs": "Skotsko, Spojené království",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cvlyjj2kz09po"
+        }
+      ],
+      "original_titles": [
+        "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+        "Billionaire donates 60 square miles of land in charity's largest-ever donation"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Čínská firma hlásí rekord v udržení jaderného plazmatu přes pět hodin",
+      "summary_cs": "Čínská firma Energy Singularity oznámila, že její experimentální tokamak HH70 udržel superhorké plazma 19 835 sekund, tedy přibližně 5,5 hodiny. Pokud se údaj potvrdí, překonala by rekord z roku 2003, kdy japonské zařízení TRIAM-1M drželo plazma 18 974 sekund. Reaktor používá vysokoteplotní supravodivé magnety a jde o první rekord držený zařízením komerční firmy. Výsledek posouvá hranice v úsilí o komerční jaderné elektrárny založené na fúzi. Data z experimentu mají pomoci vývoji další generace tokamaků.",
+      "region_cs": "Čína",
+      "sources": [
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/science/nuclear-fusion-record-plasma-china-b3105115.html"
+        },
+        {
+          "outlet": "Live Science",
+          "url": "https://www.msn.com/en-gb/science/chemistry/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours/ar-AA2jOhGl"
+        }
+      ],
+      "original_titles": [
+        "Chinese company claims fusion record by sustaining superhot plasma for over 5 hours",
+        "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Kalifornie jako první zakáže některé umělé kamenné desky kvůli silikóze",
+      "summary_cs": "Kalifornský úřad pro bezpečnost a ochranu zdraví při práci jednomyslně schválil jako první v USA zákaz výroby a instalace některých umělých kamenných materiálů. Důvodem je prudký nárůst případů silikózy, neléčitelné plicní nemoci, mezi pracovníky, kteří řežou a montují pultové desky z křemene. Nemocem jsou často vystaveni především pracovníci latinskoamerického původu. Opatření má chránit zdraví tisíců lidí v tomto oboru.",
+      "region_cs": "USA, Kalifornie",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis"
+        },
+        {
+          "outlet": "Los Angeles Times",
+          "url": "https://www.msn.com/en-us/news/other/to-protect-workers-from-deadly-disease-california-advances-quartz-countertop-ban/ar-AA2jPgz1"
+        }
+      ],
+      "original_titles": [
+        "California passes historic ban on some artificial stone products amid lung disease crisis",
+        "To protect workers from deadly disease, California advances quartz countertop ban"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Fervo Energy dostane půjčku 4,3 miliardy dolarů na geotermální elektrárnu",
+      "summary_cs": "Ministerstvo energetiky USA oznámilo, že texaská společnost Fervo Energy dostane půjčku až 4,3 miliardy dolarů. Peníze mají pomoci postavit rozsáhlou geotermální elektrárnu typu enhanced v americkém státě Utah, která by čerpala čistou energii z tepla hluboko pod zemí. Oznámení přišlo ve středu jako součást podpory čisté energetiky. Zda projekt dosáhne plánovaných parametrů a kdy začne dodávat elektřinu, zatím zůstává otevřené.",
+      "region_cs": "USA, Utah",
+      "sources": [
+        {
+          "outlet": "Los Angeles Times",
+          "url": "https://www.msn.com/en-us/news/other/trump-administration-backs-clean-geothermal-power-with-43-billion-loan/ar-AA2jIF2B"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html"
+        }
+      ],
+      "original_titles": [
+        "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
+        "Trump administration backs clean geothermal power with $4.3-billion loan"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "science_health",
+      "impact": 8,
+      "published": false,
+      "rejection_reason": "Only one source (UN News) reports the Bhutan certification. The WHO World Malaria Report piece supports only the global context and does not mention Bhutan, so the core facts are not supported by two sources.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Bhutan certified malaria-free by WHO",
+        "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 6,
+      "published": false,
+      "rejection_reason": "Only one news source (Mongabay) covers the Supreme Court ruling. The Singapore NEA notice concerns haze and some of the same companies but does not report the ruling, so the core facts lack two supporting sources.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
+        "NEA Issues Notices Under The Transboundary Haze Pollution Act"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Japonská sonda na Měsíci možná našla kámen z jeho pláště",
+      "summary_cs": "Japonská sonda SLIM, která v lednu 2024 přistála na Měsíci na špičce, objevila kámen, který pravděpodobně pochází z měsíčního pláště. Vědci z univerzity Okayama a agentury JAXA ho pojmenovali Dalmatin a analyzovali jeho složení spektroskopií. Nalezený olivín s velkými krystaly a vysokým podílem hořčíku naznačuje, že se vytvořil hluboko uvnitř Měsíce. Potvrzení původu bude vyžadovat přivézt vzorky na Zemi, ale nález nabízí vzácný pohled na vznik Měsíce.",
+      "region_cs": "Měsíc, Japonsko",
+      "sources": [
+        {
+          "outlet": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04158-w"
+        },
+        {
+          "outlet": "New Scientist",
+          "url": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        }
+      ],
+      "original_titles": [
+        "Japan’s moon lander has found a rock from the lunar mantle for the first time",
+        "This Moon rock could be long-sought piece of lunar mantle"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 92687,
+    "output_tokens": 13730,
+    "cost_usd": 0.0161337
+  },
+  "buttondown_id": "em_1c42t4kdzz9mdrgwpndjh1ye0v",
+  "sent_live": true
+}
