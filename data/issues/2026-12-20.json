@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-20",
+  "note": "",
+  "stories": [
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "V Koloradu objevili nový druh rejska, první nový suchozemský savec USA za 88 let",
+      "summary_cs": "Vědci v pohoří San Juan na jihozápadě Kolorada objevili nový druh rejska, který dostal jméno Sorex miipuvuchi. Je to první nově popsaný suchozemský savec ve Spojených státech za více než 80 let. Drobné zvíře měří jen 76 milimetrů, váží méně než pět gramů a podle vědců zde přežilo už od pleistocénu. Jméno pochází z jazyka kmene Ute a znamená „malý“. Objev připomíná, že i v dobře prozkoumané krajině mohou žít dosud neznámé druhy.",
+      "region_cs": "USA, Colorado",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered"
+        },
+        {
+          "outlet": "Smithsonian",
+          "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/"
+        }
+      ],
+      "original_titles": [
+        "Scientists discover first new land mammal in the US for 88 years",
+        "A Teensy, Furry Shrew That Weighs Less Than a Dime Is the United States’ First Brand-New Land Mammal Species in 88 Years"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Kyseliny ve spermatu včelích trubců chrání včely před nosematózou",
+      "summary_cs": "Vědci z Kalifornské univerzity v Riversidu zjistili, že samci včel produkují ve semenné tekutině kyseliny, které brání šíření parazita Nosema. Ten napadá střevo včel a může je připravit o živiny, takže hynou hladem. Studii otiskl časopis PNAS. V laboratorních pokusech včely, které dostávaly kyseliny přirozeně se vyskytující v citronech a rebarboře, měly o 73 procent méně infekcí než kontrolní skupina. Výsledek by mohl včelařům pomoci posílit obranyschopnost úlů, zatím však jde o testy v laboratoři a v reálných úlech je třeba ověřit přínos.",
+      "region_cs": "USA, Kalifornie",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+        },
+        {
+          "outlet": "news.ucr.edu",
+          "url": "https://news.ucr.edu/articles/2026/12/16/honeybee-ejaculate-kills-deadly-fungus"
+        }
+      ],
+      "original_titles": [
+        "Honeybee semen contains a secret weapon against a deadly parasite",
+        "A combination of acids produced in honeybee ejaculate effectively protects the pollinators from a fungal parasite. UC Riverside researchers determined"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 3,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Soudce v Memphisu zrušil odsouzení nevinného muže, který si odseděl téměř 20 let",
+      "summary_cs": "Soudce Javier Bailey II. z Memphisu v americkém Tennessee zrušil odsouzení Andrewa Hayese, který byl za vraždu z roku 2007 uvězněn téměř dvacet let. Hayes, který má intelektuální postižení, byl odsouzen hlavně na základě přiznání učiněného po 27 hodinách výslechu. Po propuštění řekl, že je to „nejlepší pocit na světě“. Soudce v téměř čtyřminutovém projevu k němu promluvil jako člověk k člověku a řekl mu, že nemusí dohnat dvacet let za jediný den. Projev se na internetu rozšířil.",
+      "region_cs": "USA, Tennessee",
+      "sources": [
+        {
+          "outlet": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/2026/12/19/us-judge-gives-emotional-speech-to-man-released-from-prison-after-nearly-20-years-for-crime-he-didnt-commit/"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years"
+        }
+      ],
+      "original_titles": [
+        "US judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+        "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 3,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Richard Glossip unikl popravě a po téměř 30 letech v cele je na svobodě",
+      "summary_cs": "Oklahomský Richard Glossip, který měl devětkrát naplánovaný termín popravy, dostal od soudce trest na zkoušku a zůstane na svobodě. Soud zohlednil téměř třicet let, které strávil ve vězení za případ z roku 1997, kdy byl zavražděn majitel motelu. Glossip v listopadu přiznal méně závažný trestný čin, že lhal policii a pomáhal skrývat důkazy, vraždu ale i nadále popírá. Podle něj je třeba trest smrti zrušit, protože nevinný člověk může být popraven. Doma v Oklahoma City se nyní těší z prvních Vánoc na svobodě po desetiletích.",
+      "region_cs": "USA, Oklahoma",
+      "sources": [
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/richard-glossip-death-penalty-execution-b3105646.html"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/video/oklahomas-richard-glossip-says-avoiding-execution-was-overwhelming-in-most-incredible-way-ef8aafecbe444a4cb1c1305f70a5e7c2"
+        }
+      ],
+      "original_titles": [
+        "Former death row inmate Richard Glossip speaks out after dodging execution nine times: ‘It’s finally done’",
+        "Oklahoma’s Richard Glossip says avoiding execution was ‘overwhelming’ in ‘most incredible way’"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "science_health",
+      "impact": 3,
+      "published": false,
+      "rejection_reason": "Not genuinely positive: the articles describe a court warning against unproven stem cell treatment for autism, a regulatory story rather than good news.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Stem cell therapy for autism: What the Supreme Court wants the government to stop, and why? | Explained",
+        "Knowledge Nugget | Stem Cell Therapy for Autism: Science, risks and why the government is stepping in?"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 66947,
+    "output_tokens": 12971,
+    "cost_usd": 0.013180200000000001
+  },
+  "buttondown_id": "em_0vrwcrf3wz9vvay7d35sr0j9jm",
+  "sent_live": true
+}
