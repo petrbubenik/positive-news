@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-21",
+  "note": "",
+  "stories": [
+    {
+      "topic": "tech",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Japonští vědci vyrobili recyklovatelný plast z oxidu uhličitého",
+      "summary_cs": "Japonští chemici vyvinuli způsob, jak vyrobit recyklovatelný plast z oxidu uhličitého, tedy z plynu, který přispívá ke změně klimatu. Postup funguje za pokojové teploty a běžného atmosférického tlaku a neobejde se ani bez katalyzátoru, což výrobci dlouho hledali. Vědci tak řeší dva zásadní ekologické problémy najednou. Podle serveru Ars Technica se hlavní přínos pro klima projeví až při recyklaci plastu, kdy lze materiál znovu využít a průmysl tak získává cestu k udržitelnější výrobě.",
+      "region_cs": "Japonsko",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide"
+        },
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+        }
+      ],
+      "original_titles": [
+        "Scientists make recyclable plastic from carbon dioxide in double advance",
+        "Chemists turn carbon dioxide from the air into recyclable plastic"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Sicílie bude mladým, kteří na ostrově zůstanou, platit až 500 eur měsíčně",
+      "summary_cs": "Sicilská vláda schválila granty až 500 eur měsíčně pro mladé lidi ve věku 18 až 25 let, kteří zůstanou na ostrově. Oprávnění mohou získat na nájem nebo vzdělání, a to až 6 000 eur ročně. Program nazvaný „příjem pro zůstání“ reaguje na dramatický úbytek obyvatel, protože desítky tisíc mladých lidí v posledních letech odešly za prací nebo studiem na italskou pevninu. Cílem je zadržet odliv mladých a podpořit život na ostrově.",
+      "region_cs": "Itálie, Sicílie",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://www.msn.com/en-us/news/world/sicily-to-offer-500-a-month-to-stop-young-people-leaving/ar-AA2jNECJ"
+        }
+      ],
+      "original_titles": [
+        "Sicily approves €500-a-month grants for young people who stay on the island",
+        "Sicily to offer €500 a month to stop young people leaving"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Vědci našli příčinu vzácné cukrovky v dosud přehlížené části DNA",
+      "summary_cs": "Vědci z univerzity v Exeteru objevili dosud neznámou genetickou příčinu vzácné formy cukrovky u kojenců. Mutace ve dvou genech, které netvoří bílkoviny, narušují fungování zhruba 800 dalších genů, z nichž mnohé souvisejí s imunitním systémem. Studie identifikovala tuto poruchu u 19 dětí, které byly vyšetřeny díky bezplatnému genetickému testování. Výsledky mohou pomoci pochopit mechanismy i u běžnější cukrovky 1. typu a otevírají cestu k novým léčbám. Nález ukazuje, že i dosud přehlížená část DNA může vysvětlit nemoci.",
+      "region_cs": "Británie",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm"
+        },
+        {
+          "outlet": "Studie: The American Journal of Human Genetics",
+          "url": "https://doi.org/10.1016/j.ajhg.2026.02.017"
+        }
+      ],
+      "original_titles": [
+        "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+        "Bi-allelic variants in the non-protein-coding minor spliceosome components RNU6ATAC and RNU4ATAC cause syndromic monogenic autoimmune diabetes"
+      ]
+    },
+    {
+      "topic": "tech",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Vědci sestrojili první jaderné hodiny, ukazují stabilitu i potenciál",
+      "summary_cs": "Vědci sestrojili první jaderné hodiny, které místo elektronů využívají atomové jádro tória-229. Hodiny běží při pokojové teplotě v malém krystalu fluoridu vápenatého a samy si udržují nastavení pomocí zpětné vazby. Jejich stabilita je za den srovnatelná s cesiovými hodinami, které definují sekundu, ale stále jsou nejméně tisíckrát horší než nejlepší atomové hodiny. Tým z Vídeňské technické univerzity plánuje verzi, která by mohla být vynesena na družice Galileo. Nejpřesnější jaderné hodiny mohou jednou posunout měření času.",
+      "region_cs": "Rakousko",
+      "sources": [
+        {
+          "outlet": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/the-worlds-first-nuclear-clock-is-ticking/"
+        },
+        {
+          "outlet": "nature.com",
+          "url": "https://www.nature.com/articles/s41586-026-11084-4"
+        }
+      ],
+      "original_titles": [
+        "The world’s first nuclear clock is ticking",
+        "Abstract"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Austrálie jako první na světě legalizovala terapii MDMA proti traumatu",
+      "summary_cs": "Austrálie se stala první zemí, která legalizovala terapii podpořenou MDMA, a od roku 2023 ji podstoupilo více než 200 lidí. Jedním z nich je bývalý policista Mark Turner, který se léta potýkal s posttraumatickou stresovou poruchou po hrůzách, jež na službě zažil. Popisuje, že MDMA na chvíli utlumí neustálý poplach v hlavě a umožní vidět cestu vpřed. Jeho příběh ukazuje, že nová metoda může lidem s těžkými traumaty otevřít cestu k uzdravení.",
+      "region_cs": "Austrálie",
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3378848/australias-world-first-mdma-therapy-opens-way-forward-after-trauma"
+        },
+        {
+          "outlet": "AFP",
+          "url": "https://www.msn.com/en-gb/news/other/australias-world-first-mdma-therapy-opens-up-way-forward-after-trauma/ar-AA2k0ple"
+        }
+      ],
+      "original_titles": [
+        "Australia’s world-first MDMA therapy opens ‘way forward’ after trauma",
+        "Australia's world-first MDMA therapy opens up 'way forward' after trauma"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only one source (ScienceDaily aggregator) supports the bee nutrition finding; the WSU primary source reports colony losses and does not back the core facts, and the Nature study dates from August 2025, so the news is old.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+        "Commercial honey bee colony losses in the U.S. could reach 60 to 70% in 2025, according to entomologists at Washington State University. Over the past"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "The story is primarily about human trafficking, with reports of beatings, deaths and ransom detention; the rescue is not presented as genuinely positive news overall.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Thai authorities rescue 240 people, probe suspected trafficking network",
+        "Over 120 migrants found on Thai island in human trafficking probe",
+        "Thai police launch trafficking probe as 240 foreigners found on islands"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 74506,
+    "output_tokens": 14545,
+    "cost_usd": 0.0147231
+  },
+  "buttondown_id": "em_1nmaew0fjm88n9x1grvyzyc38x",
+  "sent_live": true
+}
