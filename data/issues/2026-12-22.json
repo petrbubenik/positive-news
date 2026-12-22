@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-22",
+  "note": "",
+  "stories": [
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Woodland Trust vybral 13 milionů liber na záchranu walesského panství Nannau",
+      "summary_cs": "Charitativní organizace Woodland Trust vybrala 13 milionů liber, aby mohla převzít panství Nannau v severním Walesu o rozloze 3 783 akrů, tedy asi 1 530 hektarů. Panství, jehož historie sahá přes 800 let, leží v oblasti Eryri a zahrnuje starý listnatý les, pralesovité porosty a stromy, z nichž jeden dub má obvod přes devět metrů. Podle organizace se takových stromů v Evropě nachází jen asi 200. Charita chce obnovit lesy, vytvářet nová stanoviště pro vzácné druhy a zapojit místní komunity. Hospodaření farmářů bude pokračovat a připravuje se dlouhodobá vize na sto let.",
+      "region_cs": "Wales, Velká Británie",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/uk/a-welsh-estate-with-more-than-800-years-of-history-was-put-up-for-sale-a-conservation-charity-raised-13-million-in-just-over-a-month-to-buy-its-3783-acres-and-plans-to-restore-its-ancient-rainforest/articleshow/136947218.cms"
+        }
+      ],
+      "original_titles": [
+        "Nannau Estate Conservation: Woodland Trust raises £13 million; farmers and residents shape restoration",
+        "'Extraordinary response' as charity raises £13m to save historic estate"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Jamaika snižuje počet vražd, letos může klesnout pod 500 poprvé od roku 1989",
+      "summary_cs": "Jamajka zaznamenává výrazný pokles počtu vražd. Podle policejních dat by letos mohlo být méně než 500 vražd, poprvé od roku 1989, pokud v posledních dnech roku nezemře více než dvanáct lidí. Oproti 652 vraždám z roku 2025 jde o pokles o více než čtvrtinu. Klesly také loupeže, o téměř 31 %, a střelby, o 29 %. Policie v roce 2025 zabavila přes 1 200 zakázaných zbraní, o 44 % více než předchozí rok, a zavedla společné zásahy s armádou i protigangové razie. Premiér Andrew Holness označil zlepšení za národní průlom.",
+      "region_cs": "Jamajka",
+      "sources": [
+        {
+          "outlet": "ABC News (US)",
+          "url": "https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491"
+        },
+        {
+          "outlet": "The Independent",
+          "url": "https://www.msn.com/en-ie/news/other/jamaica-slashes-murders-25-with-anti-gang-raids-and-border-controls/ar-AA2k7jkv"
+        }
+      ],
+      "original_titles": [
+        "Homicides in Jamaica on pace to fall below 500 for 1st time since 1989",
+        "Jamaica slashes murders 25% with anti-gang raids and border controls"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Šťáva z červené řepy může u těhotných s ledvinami snížit počet závažných komplikací",
+      "summary_cs": "Denní pití šťávy z červené řepy by mohlo pomoci těhotným ženám s chronickým onemocněním ledvin i jejich dětem. V malé randomizované studii na 108 ženách z osmi britských nemocnic dostávala jedna skupina běžnou péči a druhá denně šťávu s dusičnany. U žen se šťávou byl počet závažných nežádoucích příhod přibližně o 70 % nižší, přičemž polovina z nich se týkala novorozenců. Nebyly zjištěny bezpečnostní problémy ani zvýšení hladiny draslíku v krvi. Studie měla hlavně ověřit proveditelnost, takže je potřeba větší výzkum.",
+      "region_cs": "Velká Británie",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm"
+        },
+        {
+          "outlet": "Studie: Kidney International Reports",
+          "url": "https://doi.org/10.1016/j.ekir.2026.106704"
+        }
+      ],
+      "original_titles": [
+        "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
+        "Randomized Trial of Dietary Nitrate Supplementation in CKD Pregnancy (ORCHARD-BEET)"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 3,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Šimpanz Roger se jako první svého druhu dočkal kardiostimulátoru",
+      "summary_cs": "Šimpanz Roger z útulku Save the Chimps na Floridě se stal prvním šimpanzem, kterému byl implantován kardiostimulátor. Třicetipětiletý samec, který je alfa samcem rodinné skupiny s více než dvaceti zvířaty, byl na jaře diagnostikován s úplnou srdeční blokádou, která může vést k náhlé zástavě srdce. Ošetřovatelé si všimli pádu srdeční frekvence díky pravidelným dobrovolným vyšetřením. Minimálně invazivní operace proběhla v srpnu a Roger se plně zotavil. Výsledky by mohly pomoci i dalším šimpanzům s onemocněním srdce.",
+      "region_cs": "USA, Florida",
+      "sources": [
+        {
+          "outlet": "Smithsonian",
+          "url": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cx053352qemdo?googsrc=ai-uk"
+        }
+      ],
+      "original_titles": [
+        "Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
+        "Roger becomes first chimp to get pacemaker, sanctuary says"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "science_health",
+      "impact": 7,
+      "published": false,
+      "rejection_reason": "Only one source (Scientific American) reports the daraxonrasib trial results; the SEER statistics page is general cancer data and does not support the news.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "A pancreatic cancer drug is one of the biggest breakthroughs of 2026",
+        "Statistics at a Glance"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only Mongabay reports the Maasai women's grassland restoration; the linked 2021 paper concerns rainfall variability and livestock and does not support the news.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
+        "Rainfall variability and socio-economic constraints on livestock production in the Ngorongoro Conservation Area, Tanzania"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only one source (ScienceDaily aggregator) reports the bee nutrition finding; the WSU article covers colony losses and does not support the nutrient discovery.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+        "Commercial honey bee colony losses in the U.S. could reach 60 to 70% in 2025, according to entomologists at Washington State University. Over the past"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 86692,
+    "output_tokens": 10735,
+    "cost_usd": 0.0140367
+  },
+  "buttondown_id": "em_6r1x2c2xwh8bfs8s60zw7e7zaj",
+  "sent_live": true
+}
