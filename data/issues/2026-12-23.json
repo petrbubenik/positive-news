@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-23",
+  "note": "",
+  "stories": [
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Keňa vyhlásila konec epidemie eboly po 42 dnech bez nových případů",
+      "summary_cs": "Keňa oficiálně vyhlásila konec epidemie eboly, která začala v říjnu a zůstala omezena na jedno ohnisko. Ministerstvo zdravotnictví to oznámilo poté, co uplynulo 42 dní bez nového potvrzeného případu; poslední pacient byl propuštěn 11. listopadu. Celkem bylo zaznamenáno devět nakažených a dva úmrtí. Úřady dohledaly 135 kontaktů a umístily je do karantény a od října prověřily více než 87 000 cestujících. Keňa je regionální dopravní uzel, proto je úspěch důležitý i pro sousední země. Světová zdravotnická organizace ale upozorňuje, že v Konžské demokratické republice epidemie stále probíhá.",
+      "region_cs": "Keňa",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169060"
+        },
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/kenya-declares-end-of-ebola-outbreak-after-42-day-countdown"
+        },
+        {
+          "outlet": "DW",
+          "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "original_titles": [
+        "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+        "Kenya declares itself free of Ebola after 42 days with no new cases",
+        "Kenya declares end of Ebola outbreak after 42-day countdown",
+        "Kenya: Ebola outbreak over, says Health Ministry"
+      ]
+    },
+    {
+      "topic": "tech",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "SpaceX poprvé dokázala získat zpět obě části rakety Starship",
+      "summary_cs": "Americká společnost SpaceX poprvé v historii získala zpět celou orbitální raketu. Nejprve 21. prosince zachytila nosný stupeň Super Heavy, o den později se v Texasu ramena věže zachytila i horní část Starship. Ta strávila na oběžné dráze přes 22 hodin a vynesla 24 satelitů Starlink. Podle Elona Muska jsou oba díly v dobrém stavu a budou znovu použity. Plně znovupoužitelné rakety mají výrazně snížit náklady na starty a jsou klíčové pro plánované mise k Měsíci a na Mars, včetně programu NASA Artemis.",
+      "region_cs": "USA, Texas",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/video/122226-cbs-evening-news/"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
+        },
+        {
+          "outlet": "DW",
+          "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "outlet": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html"
+        },
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
+        },
+        {
+          "outlet": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/"
+        }
+      ],
+      "original_titles": [
+        "SpaceX recovers both stages of Starship rocket for the first time",
+        "SpaceX completes first full recovery of Starship rocket",
+        "12/22: CBS Evening News",
+        "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+        "SpaceX achieves historic milestone in bid for fully reusable rockets",
+        "SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster",
+        "SpaceX completes historic double catch of Starship upper stage and booster",
+        "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+        "SpaceX makes historic double catch of Starship rocket",
+        "SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight",
+        "SpaceX successfully catches booster after Starship rocket launch"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only one source (Scientific American) covers the core claims about the TB vaccines; the WHO document is about TB research funding and does not back the vaccine finding.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Scientists have chased a better tuberculosis vaccine for decades. Two new shots offer promise",
+        "6. TB research and innovation"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only one news source covers the dove population increase; the other source is a 2009 Argentine study on seed dispersal, which is off-topic.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+        "Reassessing the importance of granivorous pigeons as massive, long‐distance seed dispersers"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only one news source covers the Maasai women's grassland restoration; the 2021 primary paper on rainfall variability does not support the restoration news.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
+        "Rainfall variability and socio-economic constraints on livestock production in the Ngorongoro Conservation Area, Tanzania"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Sources disagree on whether licences have already been issued (CNN says handed out on Tuesday, NYT says will soon offer), and both are teasers only.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+        "Iran grants women motorcycle licenses for the first time"
+      ]
+    },
+    {
+      "topic": "people",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "The figures come from a single news teaser; the other Guardian items are a podcast teaser and a reader letter, and the Christmas bed pledge is not yet shown as achieved.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Inside the race to get rough sleepers a bed by Christmas – podcast",
+        "Rough sleepers may face a new stigma as a result of Andy Burnham’s policy | Letters",
+        "Number of rough sleepers offered bed up by more than 75% in November"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 93389,
+    "output_tokens": 9011,
+    "cost_usd": 0.0138444
+  },
+  "buttondown_id": "em_0qnbdspg9a8fr8b3ge7tsx6jwd",
+  "sent_live": true
+}
