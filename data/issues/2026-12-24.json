@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-24",
+  "note": "",
+  "stories": [
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Experimentální vakcína by mohla chránit před rakovinou žaludku",
+      "summary_cs": "Experimentální vakcína proti bakterii Helicobacter pylori, hlavní příčině rakoviny žaludku, u myší zabránila vzniku nádoru. Vědci z Umeå University ve Švédsku nejprve zjistili, že lidé s nízkou hladinou ochranných protilátek mají vyšší riziko vředů a rakoviny žaludku. Vakcína tyto protilátky u myší spolehlivě vyvolala, zvířata měla méně zánětu a byla proti nádoru plně chráněna. Účinnost u lidí však zatím ověřena není a vědci ji chtějí dál testovat. Onemocnění přitom každoročně postihne přibližně milion lidí na celém světě.",
+      "region_cs": "Švédsko, Umeå",
+      "sources": [
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/science/vaccine-stomach-cancer-protection-breakthrough-b3108000.html"
+        },
+        {
+          "outlet": "Phys.org",
+          "url": "https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html"
+        }
+      ],
+      "original_titles": [
+        "Breakthrough experimental vaccine may protect against stomach cancer",
+        "Experimental vaccine shows promise in protecting against stomach cancer"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Indie rozšířila politiku pro vzácná onemocnění o pět dalších diagnóz",
+      "summary_cs": "Indické ministerstvo zdravotnictví rozšířilo národní politiku pro vzácná onemocnění z roku 2021 o pět dalších diagnóz, takže jich je nyní 68 místo dosavadních 63. Mezi nově zařazenými jsou například dyskeratóza, tuberózní skleróza nebo vrozená amegakaryocytární trombocytopenie. Pacienti mohou na léčbu v jednom z 16 center excelence získat až 50 lakh rupií, tedy 5 milionů rupií, na osobu. Opatření má výrazně snížit finanční zátěž rodin a usnadnit přístup ke specializované péči.",
+      "region_cs": "Indie",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/five-more-conditions-brought-under-national-policy-for-rare-diseases/article71845014.ece"
+        },
+        {
+          "outlet": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/centre-adds-five-rare-diseases-to-national-policy-extends-financial-aid/articleshow/136899495.cms"
+        }
+      ],
+      "original_titles": [
+        "Five more conditions brought under National Policy for Rare Diseases",
+        "Centre adds five rare diseases to national policy, extends financial aid"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "science_health",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Disaster coverage: the flood rescue ended with one miner dead and other flood deaths reported, so the overall story is not genuinely positive.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+        "One miner dies, 26 rescued from flooded Bolivia gold mine, local media says"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Old news resurfacing: the primary paper was published in Annals of Internal Medicine in October 2025, and only one news-type source (ScienceDaily aggregator) covers it.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+        "Comparison of an Energy-Reduced Mediterranean Diet and Physical Activity Versus an Ad Libitum Mediterranean Diet in the Prevention of Type 2 Diabetes"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only one news source (a Mongabay interview); the linked primary tagging study does not back the livelihood and catch-reduction claims.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+        "Abstract"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only one news source supports the story; the linked 2009 paper concerns Argentine doves and seed dispersal and is unrelated to the Bangladesh airgun ban.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+        "Reassessing the importance of granivorous pigeons as massive, long‐distance seed dispersers"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 87820,
+    "output_tokens": 10341,
+    "cost_usd": 0.013952500000000001
+  },
+  "buttondown_id": "em_5rway18e4f8qarrvemzk7993wz",
+  "sent_live": true
+}
