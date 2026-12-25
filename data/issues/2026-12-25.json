@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-25",
+  "note": "",
+  "stories": [
+    {
+      "topic": "people",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Bolívie: 26 horníků zachráněno z dolu zatopeného záplavami po dvou dnech pod zemí",
+      "summary_cs": "Vojenští potápěči zachránili v Bolívii 26 horníků, kteří téměř dva dny uvízli v zaplaveném zlatém dole San Lorenzo de Luriacani u města Sorata, asi 150 kilometrů severně od La Paz. Dole je uvěznily záplavy způsobené prudkými dešti spojenými s jevem El Niño. Bahno a kmeny stromů zablokovaly východ a horníci neměli jídlo ani vodu. Jeden člověk zahynul a jeho tělo bylo vyzvednuto až následující ráno. Záchranu komplikovaly zablokované silnice a zničené mosty, takže záchranáři k dolu museli dojít pěšky až pět hodin. Bolivijský prezident Rodrigo Paz přeživším popřál přes videohovor.",
+      "region_cs": "Bolívie",
+      "sources": [
+        {
+          "outlet": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/americas/2026/12/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground/"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+        }
+      ],
+      "original_titles": [
+        "Bolivian miners trapped by El Niño floods rescued after two days underground",
+        "26 Bolivian miners trapped by El Niño floods rescued after two days underground"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 5,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Francie získá rychlejší přístup k novému léku na rakovinu slinivky",
+      "summary_cs": "Francouzský prezident Emmanuel Macron oznámil, že americká firma Revolution Medicines souhlasila s urychleným přístupem k léku Rasonque na pokročilou rakovinu slinivky břišní. Lék s účinnou látkou daraxonrasib je v EU schválen od listopadu, ale francouzští pacienti si ho zatím nemohli hradit z veřejného pojištění kvůli vysoké ceně přesahující 35 000 eur měsíčně. Podle Evropské agentury pro léčivé přípravky žijí pacienti na léčbě v průměru 12,4 měsíce, zatímco při standardní chemoterapii 6,7 měsíce. Pojištění by mělo lék hradit od ledna 2027. Situaci výrazně pomohla petice pacientky Valérie Paecht, kterou podepsalo přes 62 000 lidí.",
+      "region_cs": "Francie",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu"
+        },
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque"
+        }
+      ],
+      "original_titles": [
+        "France to get accelerated access to pancreatic cancer treatment Rasonque",
+        "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque"
+      ]
+    },
+    {
+      "topic": "tech",
+      "impact": 3,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Obyčejné dřevo lze chemicky proměnit v průhledný a pevný materiál",
+      "summary_cs": "Vědci z Linköpingské univerzity ve Švédsku našli chemický postup, kterým lze obyčejné dřevo proměnit v průhledný, ohebný a pevný materiál. Metoda odstraní z dřeva lignin a hemicelulózu a zbylou celulózovou kostru upraví, takže se materiál zhustí bez mechanického lisování. Podle studie v časopise Advanced Functional Materials se jeho pevnost v tahu blíží hliníku a několikanásobně převyšuje běžné plasty, jako je nylon nebo polypropylen. Výzkum je zatím v laboratorním měřítku a výrobu bude nutné zjednodušit a zefektivnit, aby bylo možné materiál vyrábět průmyslově.",
+      "region_cs": "Švédsko",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+        },
+        {
+          "outlet": "Studie: Advanced Functional Materials",
+          "url": "https://doi.org/10.1002/adfm.79780"
+        }
+      ],
+      "original_titles": [
+        "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+        "Chemical Insights Into Wood Self‐Densification for the Design of High‐Performance Transparent Materials"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Only one source (Mongabay) covers the manatee story; the USGS primary source is about Florida manatee population estimates and does not support the core facts.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+        "Links"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 4,
+      "published": false,
+      "rejection_reason": "Only one news article (UN News) covers the 12-state Sudan campaign; the WHO/KSrelief primary release is a general donor report that does not clearly back the specific campaign facts.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "War-torn Sudan launches polio vaccine drive in 12 states",
+        "Support from the King Salman Humanitarian Aid and Relief Centre (KSrelief), alongside donors and partners of the Global Polio Eradication Initiative ("
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 3,
+      "published": false,
+      "rejection_reason": "Old news resurfacing: the Nature paper was published on 2026-03-11, while the ScienceDaily report appeared in late December 2026; the study is also a mouse study.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+        "Intestinal interoceptive dysfunction drives age-associated cognitive decline"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 80205,
+    "output_tokens": 11507,
+    "cost_usd": 0.013774000000000002
+  },
+  "buttondown_id": "em_014y8cdx8j9qbadcyckvqag4wj",
+  "sent_live": true
+}
