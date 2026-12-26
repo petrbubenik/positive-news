@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-26",
+  "note": "",
+  "stories": [
+    {
+      "topic": "nature",
+      "impact": 7,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Nový Jižní Wales ukončí těžbu přírodních listnatých lesů do roku 2030",
+      "summary_cs": "Australský stát Nový Jižní Wales (NSW) ukončí do července 2030 těžbu dřeva ve svých veřejných přírodních tvrdých lesích, které tak budou chráněny na více než 1,5 milionu hektarů. Vláda chce výrobu dřeva přesunout na měkké dřeviny z plantáží, které jsou už dnes ziskové a tvoří zhruba 90 procent australské těžby. Postupné ukončování začne v roce 2027, jakmile vyprší stávající smlouvy s pilami. Na podporu pracovníků a pil vyčlenila vláda 310 milionů australských dolarů, dalších 500 milionů půjde do rozšíření plantáží. Ochránci přírody rozhodnutí přivítali, průmysl ho kritizuje.",
+      "region_cs": "Austrálie, Nový Jižní Wales",
+      "sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/"
+        },
+        {
+          "outlet": "nsw.gov.au",
+          "url": "https://www.nsw.gov.au/ministerial-releases/minns-labor-government-to-phase-out-public-native-forest-logging-by-2030-and-invest-future-of-nsws-softwood-timber-industry"
+        }
+      ],
+      "original_titles": [
+        "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+        "Minns Labor Government to phase out public native forest logging by 2030 and invest in the future of NSW’s softwood timber industry"
+      ]
+    },
+    {
+      "topic": "science_health",
+      "impact": 6,
+      "published": true,
+      "rejection_reason": "",
+      "headline_cs": "Pravidelné cvičení snižuje čas strávený v srdeční arytmii o 45 procent",
+      "summary_cs": "Norská klinická studie publikovaná v časopise The BMJ ukázala, že strukturované cvičení může výrazně zmírnit fibrilaci síní, běžnou poruchu srdečního rytmu. Pacienti, kteří rok absolvovali dohled nad cvičením a trénink doma, strávili v arytmii v průměru 3,9 procenta času oproti 7,1 procenta u těch, kteří dostávali jen běžnou péči. Cvičící měli také lepší kondici a méně hospitalizací. Zlepšení kvality života mezi skupinami rozdíl nepřineslo. Studie zahrnovala 295 pacientů z norských nemocnic a byla randomizovaná, účastníci ale nebyli zaslepeni.",
+      "region_cs": "Norsko",
+      "sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+        },
+        {
+          "outlet": "Studie: BMJ",
+          "url": "https://doi.org/10.1136/bmj-2026-091648"
+        }
+      ],
+      "original_titles": [
+        "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+        "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Core news is an unusually large Antarctic ozone hole; the positive point (recovery remains on track) is a secondary detail, and the second source is only a teaser.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Ozone Recovery Remains On Track: Hole reached 27.3 million sq km; shallow depletion persists",
+        "One of the biggest ozone holes in nearly 50 years has formed over Antarctica"
+      ]
+    },
+    {
+      "topic": "nature",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Only one source concerns the manatee reappearance; the other primary source is a Florida manatee population report that is off-topic.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+        "Links"
+      ]
+    },
+    {
+      "topic": "tech",
+      "impact": 5,
+      "published": false,
+      "rejection_reason": "Both sources are versions of the same AP report and the good news is a rescue embedded in war coverage, so it is not clearly a genuinely positive story.",
+      "headline_cs": "",
+      "summary_cs": "",
+      "region_cs": "",
+      "sources": [],
+      "original_titles": [
+        "Ukrainian soldiers use ground robot to evacuate 4 civilians from front-line village",
+        "How a ground robot helps Ukraine evacuate civilians from frontline village"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 66921,
+    "output_tokens": 8990,
+    "cost_usd": 0.0111871
+  },
+  "buttondown_id": "em_621rrv2m6s88zb282ydaw8tdy2",
+  "sent_live": true
+}
